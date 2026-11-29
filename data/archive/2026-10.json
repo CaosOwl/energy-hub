@@ -195,5 +195,20 @@
    "markets"
   ],
   "score": 3.2
+ },
+ {
+  "title": "PJM, ERCOT, and SWPP all set peak load records this summer",
+  "link": "https://www.eia.gov/todayinenergy/detail.php?id=68305",
+  "summary": "Three regional transmission organizations (RTOs) set records for peak hourly load this past summer, according to data reported on Form EIA-930 and presented in the Hourly Electric Grid Monitor.",
+  "date": "2026-10-15T14:00+00:00",
+  "source": "eia",
+  "sourceName": "EIA – Today in Energy",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "markets"
+  ],
+  "score": 3.54
  }
 ]
