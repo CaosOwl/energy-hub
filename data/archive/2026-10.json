@@ -239,5 +239,66 @@
    "transition"
   ],
   "score": 3.5
+ },
+ {
+  "title": "Hybrid sales rise while battery electric sales remain lower after tax credit expiration",
+  "link": "https://www.eia.gov/todayinenergy/detail.php?id=68325",
+  "summary": "In the third quarter of 2026 (3Q26), 23% of new light-duty vehicles sold in the United States were hybrid electric, battery electric, or plug-in hybrid electric vehicles, down slightly from 24% in 3Q25. Between 3Q25 and…",
+  "date": "2026-10-19T14:00+00:00",
+  "source": "eia",
+  "sourceName": "EIA – Today in Energy",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech",
+   "markets"
+  ],
+  "score": 3.5
+ },
+ {
+  "title": "This geothermal startup produced a tiny bit of power from the seafloor",
+  "link": "https://www.canarymedia.com/articles/geothermal/geothermal-startup-power-seafloor-drilling",
+  "summary": "A tiny power plant notched a big win last month off the coast of Oregon: For nearly 30 seconds, it generated electricity using the heat of an underwater volcano. The startup Endurance Energy deployed its test unit,…",
+  "date": "2026-10-19T16:00+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "transition"
+  ],
+  "score": 3.19
+ },
+ {
+  "title": "A cleaner solution to America’s aluminum crunch is hiding in landfills",
+  "link": "https://www.canarymedia.com/articles/clean-aluminum/how-to-recover-more-scrap-metal-us",
+  "summary": "A global supply shortage and U.S. tariffs have roiled the aluminum market this year, putting greater pressure on the United States to produce more of its own metal. Plans to build or reopen giant smelters are moving…",
+  "date": "2026-10-19T07:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets",
+   "transition"
+  ],
+  "score": 3.17
+ },
+ {
+  "title": "Illinois needs batteries. Will a new incentive program help?",
+  "link": "https://www.canarymedia.com/articles/batteries/illinois-storage-procurement-incentives-results",
+  "summary": "Illinois has built out large amounts of renewables in the past decade to reach its mandate of 100% clean energy by 2050 . So far, though, it has lagged on building battery storage, which advocates say is especially…",
+  "date": "2026-10-19T07:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 3.17
  }
 ]
