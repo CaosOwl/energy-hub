@@ -372,5 +372,33 @@
    "transition"
   ],
   "score": 3.22
+ },
+ {
+  "title": "Can distributed energy work around American utilities?",
+  "link": "https://www.volts.wtf/p/can-distributed-energy-work-around",
+  "summary": "A conversation with Nick Chaset of Octopus US (and Uplight).",
+  "date": "2026-10-21T10:09+00:00",
+  "source": "volts",
+  "sourceName": "Volts (newsletter, David Roberts)",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.84
+ },
+ {
+  "title": "Doomberg Academy: Refining",
+  "link": "https://newsletter.doomberg.com/p/doomberg-academy-refining",
+  "summary": "Pro Tier: October 2026 Doom Zoom",
+  "date": "2026-10-21T13:13+00:00",
+  "source": "doomberg",
+  "sourceName": "Doomberg (newsletter)",
+  "access": "partial",
+  "region": "global",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.21
  }
 ]
