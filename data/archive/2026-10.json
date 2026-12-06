@@ -442,5 +442,62 @@
    "transition"
   ],
   "score": 3.21
+ },
+ {
+  "title": "NRC Finalizes Rule to Streamline Licensing for Reactor Designs Tested by DOE or DOW",
+  "link": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-081.pdf",
+  "summary": "",
+  "date": "2026-10-22T08:00+00:00",
+  "source": "nrc",
+  "sourceName": "US NRC News Releases",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.6
+ },
+ {
+  "title": "U.S. refineries have been running at very high rates in 2026",
+  "link": "https://www.eia.gov/todayinenergy/detail.php?id=68344",
+  "summary": "The U.S. refinery fleet has run at higher-than-normal rates this year, with refinery utilization averaging more than 95% of capacity between May and September, the highest for those months since 1998. Tight global…",
+  "date": "2026-10-22T14:00+00:00",
+  "source": "eia",
+  "sourceName": "EIA – Today in Energy",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.54
+ },
+ {
+  "title": "What kind of virtual power plant would you choose?",
+  "link": "https://www.canarymedia.com/articles/virtual-power-plants/what-virtual-power-plant-would-you-choose",
+  "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it every Thursday via Substack. Hello, everybody! Welcome back to California Wire. This week, I’m…",
+  "date": "2026-10-22T16:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Google plans big virtual power plant in energy-strapped PJM grid",
+  "link": "https://www.canarymedia.com/articles/virtual-power-plants/google-plans-big-virtual-power-plant-in-energy-strapped-pjm-grid",
+  "summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers. The tech giant and the California-based firm Voltus announced…",
+  "date": "2026-10-22T11:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "transition"
+  ],
+  "score": 3.21
  }
 ]
