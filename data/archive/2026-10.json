@@ -542,5 +542,33 @@
    "transition"
   ],
   "score": 3.22
+ },
+ {
+  "title": "Building our piece of the electric stack",
+  "link": "https://www.volts.wtf/p/building-our-piece-of-the-electric",
+  "summary": "A conversation with Sam D’Amico of Impulse.",
+  "date": "2026-10-23T10:08+00:00",
+  "source": "volts",
+  "sourceName": "Volts (newsletter, David Roberts)",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.83
+ },
+ {
+  "title": "The permitting deal collides with Trump’s war on offshore wind",
+  "link": "https://www.canarymedia.com/articles/politics/permitting-bill-offshore-wind",
+  "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. It’s been years in the making, but the U.S. Senate finally has a bipartisan permitting bill on the table that…",
+  "date": "2026-10-23T16:37+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.21
  }
 ]
