@@ -499,5 +499,48 @@
    "transition"
   ],
   "score": 3.21
+ },
+ {
+  "title": "NRC Advisory: NRC to Hold Second Workshop on New Reactor Licensing Pathways",
+  "link": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-034-a.pdf",
+  "summary": "",
+  "date": "2026-10-23T08:00+00:00",
+  "source": "nrc",
+  "sourceName": "US NRC News Releases",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.64
+ },
+ {
+  "title": "NRC Proposes $36,000 Civil Penalty Against Industrial Radiography Company for Safety Violations",
+  "link": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-016-iii.pdf",
+  "summary": "",
+  "date": "2026-10-23T08:00+00:00",
+  "source": "nrc",
+  "sourceName": "US NRC News Releases",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 4.03
+ },
+ {
+  "title": "As US grid batteries surge, risk of fires plummets",
+  "link": "https://www.canarymedia.com/articles/batteries/us-grid-batteries-fire-risk",
+  "summary": "See more from Canary Media’s ​“Chart of the Week” column . Battery fires are like shark attacks: frightening events that loom cinematically large in the American psyche and almost never actually happen. As batteries…",
+  "date": "2026-10-23T07:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "transition"
+  ],
+  "score": 3.22
  }
 ]
