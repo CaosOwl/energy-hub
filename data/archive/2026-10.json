@@ -584,5 +584,91 @@
    "markets"
   ],
   "score": 3.22
+ },
+ {
+  "title": "First reactor unit launched on Chukotka icebreaker",
+  "link": "https://www.world-nuclear-news.org/articles/first-reactor-unit-launched-on-chukotka-icebreaker",
+  "summary": "The starboard reactor unit on the new Chukotka nuclear-powered icebreaker has been brought to minimum controlled power level.",
+  "date": "2026-10-26T15:09+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.24
+ },
+ {
+  "title": "Regulatory milestone for US laser enrichment plant",
+  "link": "https://www.world-nuclear-news.org/articles/regulatory-milestone-for-us-laser-enrichment-plant",
+  "summary": "The US regulator has issued its Final Environmental Impact Statement for Global Laser Enrichment's Paducah Laser Enrichment Facility, recommending that a construction and operation licence is issued for the proposed…",
+  "date": "2026-10-26T15:39+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 6.03
+ },
+ {
+  "title": "Preparations for advanced nuclear at ports should begin now, study concludes",
+  "link": "https://www.world-nuclear-news.org/articles/preparations-for-advanced-nuclear-at-ports-should-begin-now-study-concludes",
+  "summary": "Ports should begin structured planning for advanced nuclear technology now, treating it as a long-term infrastructure and operating-model question rather than a new marine fuel, according to a new joint paper from the…",
+  "date": "2026-10-26T14:50+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.03
+ },
+ {
+  "title": "Tilted fuel assembly retrieved from Palisades plant",
+  "link": "https://www.world-nuclear-news.org/articles/tilted-fuel-assembly-retrieved-from-palisades-plant",
+  "summary": "Holtec International's operation to retrieve the fuel assembly from the plant in Michigan was completed using a purpose-built machine that was conceived, engineered, manufactured and delivered in just two weeks.",
+  "date": "2026-10-26T16:24+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 4.83
+ },
+ {
+  "title": "This group-buy campaign makes it easier to switch to induction cooking",
+  "link": "https://www.canarymedia.com/articles/electrification/group-buy-induction-cooking",
+  "summary": "Word is getting out about electric induction ranges. More and more chefs say the appliances cook just as well as or better than their gas counterparts. The stoves don’t burn climate-warming fossil fuels or release…",
+  "date": "2026-10-26T07:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.2
+ },
+ {
+  "title": "Massachusetts sets big battery goals — and the policies to back them up",
+  "link": "https://www.canarymedia.com/articles/batteries/massachusetts-sets-big-battery-goals",
+  "summary": "Just outside Boston, a developer is getting set to build a 700-megawatt storage facility that is expected to dwarf every other battery project in New England. One town over, another energy company just closed on $850…",
+  "date": "2026-10-26T07:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "transition"
+  ],
+  "score": 3.2
  }
 ]
