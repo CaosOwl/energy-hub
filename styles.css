@@ -99,7 +99,7 @@ h1, h2, h3 { font-stretch: 78%; font-weight: 700; letter-spacing: -.005em; line-
 /* ---------- navigation: bottom bar on phones, left rail on wide screens ---------- */
 .tabbar {
   position: fixed; bottom: 0; left: 0; right: 0; z-index: 20;
-  display: grid; grid-template-columns: repeat(9, 1fr);
+  display: grid; grid-template-columns: repeat(10, 1fr);
   background: color-mix(in srgb, var(--surface) 90%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom);
@@ -777,3 +777,37 @@ main { max-width: 760px; margin: 0 auto; padding: 14px 16px 24px; outline: none;
 .fp-phase-l li { display: flex; align-items: center; gap: 8px; }
 .fp-phase-l i { width: 10px; height: 10px; border-radius: 3px; flex: none; box-shadow: inset 0 0 0 .5px var(--edge); }
 .fp-phase-l b { margin-left: auto; font-variant-numeric: tabular-nums; }
+
+/* ---------- videos ---------- */
+.vid-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.card.vid { padding: 0; overflow: hidden; }
+.vid-player { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--pool); }
+.vid-player img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vid-player video { width: 100%; height: 100%; display: block; background: #000; }
+.vid-play { position: absolute; inset: 0; display: grid; place-items: center; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.vid-play > span {
+  width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center;
+  background: color-mix(in srgb, var(--pool) 72%, transparent); box-shadow: 0 0 0 2px var(--glow), 0 6px 24px -6px rgba(0, 0, 0, .6);
+  transition: transform .15s ease;
+}
+.vid-play:hover > span, .vid-play:focus-visible > span { transform: scale(1.08); }
+.vid-play svg { width: 26px; height: 26px; fill: var(--pool-ink); margin-left: 3px; }
+.vid-dur {
+  position: absolute; right: 10px; bottom: 10px; padding: 2px 7px; border-radius: 6px;
+  background: rgba(4, 18, 31, .82); color: var(--pool-ink); font-size: .76rem; font-variant-numeric: tabular-nums;
+}
+.vid-bar { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--glow); }
+.vid-body { padding: 13px 16px 15px; display: flex; flex-direction: column; }
+.vid-body h3 { margin-top: 6px; }
+.vid-done, .vid-resume { font-weight: 600; color: var(--transition); }
+.vid-resume { color: var(--accent); }
+.vid-chapters { margin-top: 10px; font-size: .88rem; }
+.vid-chapters summary { cursor: pointer; color: var(--accent); font-weight: 600; width: max-content; }
+.vid-ch { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 14px; }
+.vid-ch button {
+  display: flex; gap: 10px; width: 100%; padding: 5px 0; border: 0; background: none; text-align: left;
+  font: inherit; color: var(--ink); cursor: pointer;
+}
+.vid-ch button:hover span:last-child { text-decoration: underline; }
+.vid-ch .t { color: var(--accent); font-variant-numeric: tabular-nums; min-width: 3.4em; }
+.vid .card-actions { flex-wrap: wrap; align-items: center; gap: 6px 18px; }
