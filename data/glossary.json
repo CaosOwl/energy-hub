@@ -1474,6 +1474,304 @@
         "PUE",
         "Embodied carbon"
       ]
+    },
+    {
+      "term": "Fission",
+      "full": "Nuclear fission",
+      "category": "nuclear",
+      "level": 1,
+      "definition": "Splitting a heavy nucleus, such as uranium-235, into two lighter ones after it absorbs a neutron. Each split releases about 200 MeV and two or three new neutrons; atom for atom that is roughly 50 million times more energy than burning carbon.",
+      "related": [
+        "Chain reaction",
+        "Enrichment"
+      ]
+    },
+    {
+      "term": "Chain reaction",
+      "full": "Fission chain reaction",
+      "category": "nuclear",
+      "level": 1,
+      "definition": "Neutrons released by one fission go on to split further nuclei. If on average exactly one neutron from each fission causes another (k = 1), power stays steady; above that it grows, below it dies out.",
+      "related": [
+        "Fission",
+        "Criticality"
+      ]
+    },
+    {
+      "term": "Criticality",
+      "full": "Critical reactor",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "The state in which a chain reaction is exactly self-sustaining (multiplication factor k = 1). 'Critical' is the normal, steady operating state, not an emergency; 'first criticality' marks a new reactor's start-up.",
+      "related": [
+        "Chain reaction",
+        "Delayed neutrons"
+      ]
+    },
+    {
+      "term": "Moderator",
+      "full": "Neutron moderator",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Material that slows fast fission neutrons down to thermal speeds, where uranium-235 captures them far more readily. Ordinary water, heavy water and graphite are the usual moderators; fast reactors use none.",
+      "related": [
+        "LWR",
+        "Heavy water",
+        "Fast reactor"
+      ]
+    },
+    {
+      "term": "Control rods",
+      "full": "Control rods",
+      "category": "nuclear",
+      "level": 1,
+      "definition": "Rods of neutron-absorbing material such as boron, cadmium or hafnium, moved into or out of the core to adjust the power or shut the chain reaction down.",
+      "related": [
+        "Criticality",
+        "Delayed neutrons"
+      ]
+    },
+    {
+      "term": "Delayed neutrons",
+      "full": "Delayed neutrons",
+      "category": "nuclear",
+      "level": 3,
+      "definition": "The roughly 0.65% of fission neutrons (for uranium-235) emitted seconds to about a minute after fission, by decaying fission products. They slow the chain reaction's response enough for control rods and physical feedbacks to keep it controllable.",
+      "related": [
+        "Criticality",
+        "Control rods"
+      ]
+    },
+    {
+      "term": "Decay heat",
+      "full": "Residual decay heat",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Heat from the radioactive decay of fission products, which continues after shutdown: about 6–7% of full power at first, about 1% after an hour and about 0.5% after a day. Removing it is the central safety task after a reactor stops; losing it caused the Fukushima meltdowns.",
+      "related": [
+        "Passive safety",
+        "Defence in depth"
+      ]
+    },
+    {
+      "term": "Defence in depth",
+      "full": "Defence in depth",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Safety approach that stacks independent barriers and layers of protection: the ceramic fuel pellet, the metal cladding, the reactor pressure vessel and the containment building, backed by redundant safety systems and emergency planning.",
+      "related": [
+        "Passive safety",
+        "Core catcher"
+      ]
+    },
+    {
+      "term": "Core catcher",
+      "full": "Core melt localisation device",
+      "category": "nuclear",
+      "level": 3,
+      "definition": "A structure beneath the reactor vessel designed to collect, spread and cool molten core material in a severe accident, keeping it inside the containment. Fitted to the EPR and VVER-1200, among others.",
+      "related": [
+        "Gen III+",
+        "Defence in depth"
+      ]
+    },
+    {
+      "term": "Void coefficient",
+      "full": "Void coefficient of reactivity",
+      "category": "nuclear",
+      "level": 3,
+      "definition": "How reactivity changes when steam bubbles (voids) form in the coolant. Water-moderated reactors such as PWRs and BWRs have a negative coefficient (more steam, less power); the Soviet RBMK could have a positive one, a key factor in the Chernobyl accident.",
+      "related": [
+        "RBMK",
+        "BWR"
+      ]
+    },
+    {
+      "term": "RBMK",
+      "full": "Reaktor Bolshoy Moshchnosti Kanalny (high-power channel reactor)",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Soviet graphite-moderated, boiling-water-cooled channel reactor. It could become unstable at low power because of a positive void coefficient and had no full containment; Chernobyl unit 4 was an RBMK. Several modified units still run in Russia.",
+      "related": [
+        "Void coefficient",
+        "PWR"
+      ]
+    },
+    {
+      "term": "CANDU",
+      "full": "CANada Deuterium Uranium",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Canadian pressurised heavy-water reactor (PHWR). Using heavy water as moderator lets it run on natural, unenriched uranium, and it is refuelled while operating.",
+      "related": [
+        "Heavy water",
+        "PWR"
+      ]
+    },
+    {
+      "term": "Heavy water",
+      "full": "Deuterium oxide (D₂O)",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Water in which the hydrogen is the heavier isotope deuterium. It absorbs far fewer neutrons than ordinary water, so heavy-water-moderated reactors such as CANDU can use natural uranium.",
+      "related": [
+        "CANDU",
+        "Moderator"
+      ]
+    },
+    {
+      "term": "Pebble bed",
+      "full": "Pebble-bed reactor",
+      "category": "nuclear",
+      "level": 3,
+      "definition": "A high-temperature gas reactor whose fuel sits in tennis-ball-sized graphite spheres, each holding thousands of TRISO particles, which move slowly down through the core and can be reloaded during operation. China's HTR-PM and X-energy's Xe-100 use this design.",
+      "related": [
+        "HTGR",
+        "TRISO"
+      ]
+    },
+    {
+      "term": "Dry cask storage",
+      "full": "Dry cask storage",
+      "category": "nuclear",
+      "level": 2,
+      "definition": "Storage of spent fuel, after some years of cooling in a pool, in sealed steel and concrete containers cooled by natural air flow, usually on the plant site, pending reprocessing or a deep geological repository.",
+      "related": [
+        "Spent fuel",
+        "Deep geological repository"
+      ]
+    },
+    {
+      "term": "Day-ahead market",
+      "full": "Day-ahead auction",
+      "category": "markets",
+      "level": 1,
+      "definition": "Auction held the day before delivery (in Europe, closing at noon) that sets a price and a schedule for every period of the next day, quarter-hours since October 2025, by stacking bids in merit order. It is coupled across most of Europe.",
+      "related": [
+        "Merit order",
+        "Market coupling",
+        "Intraday market"
+      ]
+    },
+    {
+      "term": "Intraday market",
+      "full": "Intraday trading",
+      "category": "markets",
+      "level": 1,
+      "definition": "Trading after the day-ahead auction and up to shortly before delivery, so producers and suppliers can correct their positions as forecasts change. In Europe it is mostly continuous, with a few intraday auctions.",
+      "related": [
+        "Day-ahead market",
+        "Balancing market"
+      ]
+    },
+    {
+      "term": "Balancing market",
+      "full": "Balancing market",
+      "category": "markets",
+      "level": 2,
+      "definition": "Where the TSO buys and activates reserves to keep supply and demand matched in real time and the frequency at 50 Hz. Reserve capacity is usually bought in advance; the energy is paid when a reserve is activated.",
+      "related": [
+        "Balancing reserves",
+        "Imbalance price",
+        "TSO"
+      ]
+    },
+    {
+      "term": "Balancing reserves",
+      "full": "FCR, aFRR, mFRR",
+      "category": "markets",
+      "level": 3,
+      "definition": "The three main European reserve products, from fastest to slowest: FCR (frequency containment, fully active within about 30 seconds), aFRR (automatic frequency restoration, about 5 minutes) and mFRR (manual frequency restoration, about 12.5 minutes).",
+      "related": [
+        "Balancing market",
+        "Frequency control"
+      ]
+    },
+    {
+      "term": "Imbalance price",
+      "full": "Imbalance settlement price",
+      "category": "markets",
+      "level": 2,
+      "definition": "Price charged or paid to a balance responsible party for the gap between what it scheduled and what it actually produced or consumed, reflecting the TSO's balancing costs.",
+      "related": [
+        "Balancing market"
+      ]
+    },
+    {
+      "term": "Market coupling",
+      "full": "Market coupling",
+      "category": "markets",
+      "level": 2,
+      "definition": "Joint clearing of neighbouring electricity markets so that power flows from low-price to high-price zones, up to the available interconnector capacity. Prices converge unless a link is congested, in which case they split.",
+      "related": [
+        "Bidding zone",
+        "Interconnector",
+        "Day-ahead market"
+      ]
+    },
+    {
+      "term": "Bidding zone",
+      "full": "Bidding zone",
+      "category": "markets",
+      "level": 2,
+      "definition": "Area with a single wholesale electricity price, usually a country; some, such as Italy or the Nordic countries, have several. Prices differ between zones when the links between them are full.",
+      "related": [
+        "Market coupling",
+        "Grid congestion"
+      ]
+    },
+    {
+      "term": "Interconnector",
+      "full": "Interconnector",
+      "category": "markets",
+      "level": 1,
+      "definition": "High-voltage line or cable linking the grids of two countries or bidding zones, so electricity can be traded and shared across the border.",
+      "related": [
+        "Market coupling"
+      ]
+    },
+    {
+      "term": "Redispatch",
+      "full": "Redispatch",
+      "category": "markets",
+      "level": 2,
+      "definition": "TSO instruction to change power plant output after the market has cleared, for example one plant down before a bottleneck and another up beyond it, to relieve grid congestion. The cost is paid by grid users through network fees.",
+      "related": [
+        "Grid congestion",
+        "TSO"
+      ]
+    },
+    {
+      "term": "Clearing price",
+      "full": "Market clearing price",
+      "category": "markets",
+      "level": 1,
+      "definition": "The single price at which supply meets demand in an auction. In a pay-as-clear market such as the European day-ahead auction, every accepted seller receives it, whatever its own bid.",
+      "related": [
+        "Merit order",
+        "Marginal pricing"
+      ]
+    },
+    {
+      "term": "Guarantee of origin",
+      "full": "Guarantee of origin (GO)",
+      "category": "markets",
+      "level": 2,
+      "definition": "Certificate, one per MWh, proving that electricity came from a given source, usually renewable. It is traded separately from the power itself and used by suppliers to back green tariffs.",
+      "related": [
+        "PPA"
+      ]
+    },
+    {
+      "term": "TTF",
+      "full": "Title Transfer Facility",
+      "category": "markets",
+      "level": 2,
+      "definition": "The Dutch virtual gas trading hub and Europe's main gas price benchmark. Because gas plants often set the electricity price, TTF strongly influences European power prices.",
+      "related": [
+        "Merit order",
+        "CCGT"
+      ]
     }
   ]
 }
