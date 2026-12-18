@@ -169,5 +169,135 @@
    "nuclear"
   ],
   "score": 4.18
+ },
+ {
+  "title": "Rosatom planning new uranium processing plant",
+  "link": "https://www.world-nuclear-news.org/articles/rosatom-planning-new-uranium-processing-plant",
+  "summary": "A site has been selected, and design work is under way on a processing plant with a capacity of 11,000 tonnes of uranium oxide per year, according to Russia's state nuclear corporation Rosatom.",
+  "date": "2026-11-03T09:25+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 8.44
+ },
+ {
+  "title": "Turkey and South Korea explore nuclear financing cooperation",
+  "link": "https://www.world-nuclear-news.org/articles/turkey-and-south-korea-agree-on-nuclear-financing-cooperation",
+  "summary": "A framework to evaluate potential cooperation on the financing of nuclear power projects was one of a number of energy-related initiatives agreed between Turkey and South Korea.",
+  "date": "2026-11-03T12:10+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 6.04
+ },
+ {
+  "title": "Singapore enlists Finnish help in bolstering nuclear expertise",
+  "link": "https://www.world-nuclear-news.org/articles/singapore-enlists-finnish-help-in-bolstering-nuclear-expertise",
+  "summary": "The VTT Technical Research Centre of Finland and the Singapore Nuclear Research and Safety Institute have signed a five-year memorandum of understanding to deepen cooperation in nuclear safety and strengthen the…",
+  "date": "2026-11-03T10:23+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.04
+ },
+ {
+  "title": "Coal’s Revival Part II: Turning Ash Chemistry into Measurable Boiler Performance",
+  "link": "https://www.powermag.com/coals-revival-part-ii-turning-ash-chemistry-into-measurable-boiler-performance/",
+  "summary": "A field demonstration on a 500-MW-class coal-fired unit shows how targeted fuel chemistry can mitigate severe slagging and fouling while delivering measurable operating benefits—including approximately 50% lower…",
+  "date": "2026-11-03T11:08+00:00",
+  "source": "powermag",
+  "sourceName": "POWER Magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "tech"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Chairman Nieh Remarks at 2026 INPO CEO Conference",
+  "link": "https://www.nrc.gov/sites/default/files/documents/s-26-006.pdf",
+  "summary": "",
+  "date": "2026-11-03T10:00+00:00",
+  "source": "nrc",
+  "sourceName": "US NRC News Releases",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Fram Wind secures $209m grant for Norwegian floating wind project",
+  "link": "https://www.energymonitor.ai/news/fram-wind-secures-grant-wind-project/",
+  "summary": "Fram Wind Solutions has been granted $209m from Enova to support a new floating offshore wind project off the coast of Karmøy, Norway.",
+  "date": "2026-11-03T09:40+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Why batteries, not gas plants, should be data centers' first choice",
+  "link": "https://www.canarymedia.com/articles/batteries/batteries-not-gas-plants-for-data-centers",
+  "summary": "Developers and utilities are building tons of gas generation to power the data center boom. It’s an expansion that could cost them and the rest of us dearly, both in terms of climate change and money that may end up…",
+  "date": "2026-11-03T08:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Trump cuts have left tribes without millions of dollars for clean energy",
+  "link": "https://www.canarymedia.com/articles/climate-justice/trump-cuts-tribes-funds-clean-energy",
+  "summary": "This story was originally published by Grist . Sign up for Grist's weekly newsletter . Every year, Kotzebue, a small city in northwest Alaska, has a three-month window to receive all the diesel fuel it will use…",
+  "date": "2026-11-03T08:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Frontier Energy secures $195m debt facility for Waroona project",
+  "link": "https://www.energymonitor.ai/news/frontier-energy-195m-debt-facility-waroona/",
+  "summary": "Frontier Energy has signed a Syndicated Facility Agreement (SFA) for debt facilities to support the Stage One of its Waroona project.",
+  "date": "2026-11-03T07:17+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.21
  }
 ]
