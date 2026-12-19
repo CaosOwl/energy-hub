@@ -526,5 +526,49 @@
    "nuclear"
   ],
   "score": 5.22
+ },
+ {
+  "title": "A Michigan utility’s iffy plan to trap CO2 from its new gas plants",
+  "link": "https://www.canarymedia.com/articles/carbon-capture/michigan-utility-gas-plants",
+  "summary": "Can a utility commit to building massive gas plants and still achieve zero carbon emissions? DTE Electric in southeast Michigan says yes, and it outlines how in a 20-year plan currently being considered by regulators.…",
+  "date": "2026-11-04T08:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets",
+   "transition"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "These cranberry bogs come with a side of solar",
+  "link": "https://www.canarymedia.com/articles/food-and-farms/cranberry-bogs-side-of-solar",
+  "summary": "It’s cranberry season in southeastern Massachusetts. At bogs throughout the region, growers are collecting the ruby-red berries destined for holiday cakes, juice bottles, and cans of jellied sauce. At two farms,…",
+  "date": "2026-11-04T08:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "RWE wins contract for three power station projects in Germany",
+  "link": "https://www.energymonitor.ai/news/rwe-wins-contract-power-station-germany/",
+  "summary": "RWE has been awarded contracts to construct three new hydrogen-compatible gas-fired power stations in North Rhine-Westphalia.",
+  "date": "2026-11-04T07:47+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition"
+  ],
+  "score": 3.22
  }
 ]
