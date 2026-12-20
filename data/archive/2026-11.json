@@ -886,5 +886,224 @@
    "transition"
   ],
   "score": 3.21
+ },
+ {
+  "title": "Copenhagen Atomics to build deconversion facility",
+  "link": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-to-build-deconversion-facility",
+  "summary": "Danish molten salt reactor developer Copenhagen Atomics has signed a memorandum of understanding with uranium enrichment services provider Urenco to construct a uranium deconversion facility in Copenhagen.",
+  "date": "2026-11-05T14:39+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 8.43
+ },
+ {
+  "title": "Belgian nuclear power plant negotiations extended",
+  "link": "https://www.world-nuclear-news.org/articles/belgian-nuclear-power-plant-negotiations-extended",
+  "summary": "The Belgian state, Engie and Electrabel have agreed to postpone to 12 December the target date for the conclusion of the heads of terms for the potential acquisition of Belgium's seven nuclear power reactors by the…",
+  "date": "2026-11-05T12:24+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.21
+ },
+ {
+  "title": "IHI to supply components for first Polish AP1000",
+  "link": "https://www.world-nuclear-news.org/articles/ihi-to-supply-components-for-first-polish-ap1000",
+  "summary": "Japanese engineering firm IHI Corporation has received an order from Westinghouse covering engineering and procurement activities for long-lead items for one containment vessel and an associated large steel module for…",
+  "date": "2026-11-05T15:02+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.03
+ },
+ {
+  "title": "Candidates announced for the 2027 ANS national election",
+  "link": "https://www.ans.org/news/2026-11-05/article-8559/candidates-announced-for-the-2027-ans-national-election/",
+  "summary": "Candidates have been announced to fill eight leadership positions in the American Nuclear Society. Following the ANS national election, terms for each of these positions will begin in June 2027. The new vice…",
+  "date": "2026-11-05T18:08+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.24
+ },
+ {
+  "title": "Oak Ridge’s Transuranic Waste Processing Center gets upgrades",
+  "link": "https://www.ans.org/news/2026-11-05/article-8558/oak-ridges-transuranic-waste-processing-center-gets-upgrades/",
+  "summary": "The Department of Energy’s Office of Environmental Management has announced that part of the Transuranic Waste Processing Center (TWPC) at the Oak Ridge Reservation cleanup site has been remodeled and updated with new…",
+  "date": "2026-11-05T14:11+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 4.17
+ },
+ {
+  "title": "A Syzygy in Nuclear Energy",
+  "link": "https://www.powermag.com/a-syzygy-in-nuclear-energy/",
+  "summary": "How do you know when you’re in a technological renaissance? When science, technology, and economics have lined up to produce something new. COMMENTARY In Europe it took artists, scientists, and craftspeople until 1550…",
+  "date": "2026-11-05T12:42+00:00",
+  "source": "powermag",
+  "sourceName": "POWER Magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "tech"
+  ],
+  "score": 4.01
+ },
+ {
+  "title": "Interactive: Tracking negotiating texts at the COP31 climate summit",
+  "link": "https://www.carbonbrief.org/interactive-tracking-negotiating-texts-at-the-cop31-climate-summit",
+  "summary": "The centrepiece of every UN climate summit is for countries to negotiate the wording of a large number of legal… The post Interactive: Tracking negotiating texts at the COP31 climate summit appeared first on Carbon…",
+  "date": "2026-11-05T14:13+00:00",
+  "source": "carbonbrief",
+  "sourceName": "Carbon Brief",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.85
+ },
+ {
+  "title": "Refineries have shifted production away from gasoline to middle distillates",
+  "link": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
+  "summary": "Particularly high refinery margins for distillate fuel oil and jet fuel have contributed to shifts in the refinery yields of major products in 2026. Data from our latest Petroleum Supply Monthly—which includes data…",
+  "date": "2026-11-05T14:00+00:00",
+  "source": "eia",
+  "sourceName": "EIA – Today in Energy",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.53
+ },
+ {
+  "title": "Revolution Wind Offshore Wind Project Enters Commercial Operation",
+  "link": "https://www.powermag.com/revolution-wind-offshore-wind-project-enters-commercial-operation/",
+  "summary": "Denmark-headquartered offshore wind developer Orsted said its 704-MW Revolution Wind project off the coast of Rhode Island has reached full commercial operation. The company made the announcement in a Nov. 5 call with…",
+  "date": "2026-11-05T18:05+00:00",
+  "source": "powermag",
+  "sourceName": "POWER Magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Eaton CEO: AC to DC migration for data centers ‘is real’",
+  "link": "https://www.utilitydive.com/news/eaton-ceo-ac-to-dc-migration-is-real-because-of-large-power-savings/873887/",
+  "summary": "The electrical equipment multinational says it’s poised to capitalize on the trend by investing in solid-state transformers. But the “timing of that transition is not under our control,” said CEO Paulo Ruiz.",
+  "date": "2026-11-05T17:05+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech",
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Will PG&E’s $2B grid cutbacks derail California’s clean energy buildout?",
+  "link": "https://www.canarymedia.com/articles/utilities/pge-2b-cut-in-grid-investments",
+  "summary": "This is California Wire , a weekly newsletter from Jeff St. John on the state’s clean energy transition. Subscribe to get it every Thursday via Substack. Hello, everyone! We’ve got a lot of postelection news to cover…",
+  "date": "2026-11-05T17:00+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Co-located solar, storage jumps to 16% of all solar installations, up from 2% in 2017: EIA",
+  "link": "https://www.utilitydive.com/news/storage-solar-colocation-eia-seia/873882/",
+  "summary": "The share of solar projects co-located with storage is projected to pass 30% over the next two years, based on planned additions, according to a report from the U.S. Energy Information Administration.",
+  "date": "2026-11-05T16:37+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech",
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Entergy sees progress on Arkansas data center deal, strong Q3 sales",
+  "link": "https://www.utilitydive.com/news/entergy-makes-progress-on-arkansas-data-center-reports-strong-q3-sales/873873/",
+  "summary": "The New Orleans-based company separately inked firm pipeline contracts for enough natural gas to support 10 new combined-cycle power plants in Louisiana, CEO Drew Marsh said Monday.",
+  "date": "2026-11-05T15:51+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets",
+   "tech"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "A third major US offshore wind farm is now fully operational",
+  "link": "https://www.canarymedia.com/articles/offshore-wind/revolution-wind-fully-operational",
+  "summary": "The offshore wind farm Revolution Wind is completely up and running — despite the Trump administration’s repeated and ongoing efforts to halt development of the $6.2 billion project. On Thursday, the Danish energy giant…",
+  "date": "2026-11-05T15:00+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Exelon, Invenergy complaints at FERC seek capacity market changes",
+  "link": "https://www.utilitydive.com/news/exelon-invenergy-ferc-complaint-pjm-miso-capacity-market-/873845/",
+  "summary": "Exelon asked the Federal Energy Regulatory Commission to order PJM to adopt a “prompt” capacity auction, while Invenergy wants the Midcontinent grid operator to let HVDC merchant lines receive capacity payments.",
+  "date": "2026-11-05T14:27+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets",
+   "tech"
+  ],
+  "score": 3.21
  }
 ]
