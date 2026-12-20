@@ -829,5 +829,62 @@
    "transition"
   ],
   "score": 3.23
+ },
+ {
+  "title": "Helen to assess environmental impacts of SMR in Helsinki",
+  "link": "https://www.world-nuclear-news.org/articles/helen-to-assess-environmental-impacts-of-smr-in-helsinki",
+  "summary": "Finland's Helen Ydinvoima Oy has launched an environmental impact assessment on the construction of a small nuclear power plant at one of three potential sites in Helsinki.",
+  "date": "2026-11-05T10:40+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.25
+ },
+ {
+  "title": "Algae early-warning system aims to offer safety, operational benefits",
+  "link": "https://www.world-nuclear-news.org/articles/algae-early-warning-system-aims-to-offer-safety-operational-benefits",
+  "summary": "An AI-based system has been developed to anticipate the arrival of floating vegetation masses at the cooling system of the Ascó Nuclear Power Plant in Spain, and is a significant advance on traditional visual inspection…",
+  "date": "2026-11-05T06:17+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.02
+ },
+ {
+  "title": "Panamint Capital closes $1.8bn loan for Big Rooter Power project",
+  "link": "https://www.energymonitor.ai/news/panamint-capital-loan-big-rooter-power/",
+  "summary": "Panamint Capital has reached financial close on the initial phase of a $1.8bn Green Loan to finance construction of Big Rooter Power.",
+  "date": "2026-11-05T09:40+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "NHPC and Essar announce $475m renewable project in Andhra Pradesh, India",
+  "link": "https://www.energymonitor.ai/news/nhpc-essar-475m-renewable-project/",
+  "summary": "Essar Renewables has entered into a PPA with NHPC to develop a 300MW renewable energy project in Andhra Pradesh, India.",
+  "date": "2026-11-05T08:08+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition"
+  ],
+  "score": 3.21
  }
 ]
