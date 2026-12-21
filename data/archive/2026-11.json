@@ -1218,5 +1218,280 @@
    "transition"
   ],
   "score": 3.2
+ },
+ {
+  "title": "Calogena awarded EU funding for SMR deployment",
+  "link": "https://www.world-nuclear-news.org/articles/calogena-awarded-eu-funding-for-smr-deployment",
+  "summary": "French small modular reactor developer Calogena has been awarded EUR40 million (USD44.6 million) through the European Commission's Innovation Fund to support the potential construction of its first commercial nuclear…",
+  "date": "2026-11-06T12:31+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 9.6
+ },
+ {
+  "title": "Construction of Chinese HTGR begins",
+  "link": "https://www.world-nuclear-news.org/articles/construction-of-chinese-htgr-begins",
+  "summary": "The first batch of concrete has been poured for the nuclear island of the high-temperature gas-cooled reactor that forms part of the initial phase of the Jiangsu Xuwei Nuclear Heating and Power Plant, China National…",
+  "date": "2026-11-06T12:47+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.2
+ },
+ {
+  "title": "Reactor components completed for El Dabaa 1",
+  "link": "https://www.world-nuclear-news.org/articles/reactor-components-completed-for-el-dabaa-1",
+  "summary": "All the key components have now been manufactured for the first unit’s reactor at Egypt's El Dabaa Nuclear Power Plant.",
+  "date": "2026-11-06T11:35+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.2
+ },
+ {
+  "title": "Thea Energy, MIT collaborate on testing stellarator magnet technology",
+  "link": "https://www.ans.org/news/2026-11-06/article-8563/thea-energy-mit-collaborate-on-testing-stellarator-magnet-technology/",
+  "summary": "Stellarator developer Thea Energy has announced that it is collaborating with the Massachusetts Institute of Technology on the testing and validation of an encircling magnet coil for the fusion firm’s Eos stellarator.…",
+  "date": "2026-11-06T16:13+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.26
+ },
+ {
+  "title": "X-energy selects Fluor for second Xe-100 project",
+  "link": "https://www.world-nuclear-news.org/articles/x-energy-selects-fluor-for-second-xe-100-project",
+  "summary": "Fluor Corporation is to provide design and engineering services to support the second-of-a-kind US project featuring X-energy's Xe-100, at Energy Northwest's proposed Cascade Advanced Energy Facility near Richland,…",
+  "date": "2026-11-06T11:49+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.0
+ },
+ {
+  "title": "U.K. energy bill proposes changes to waste transport regulation",
+  "link": "https://www.ans.org/news/2026-11-06/article-8564/uk-energy-bill-proposes-changes-to-waste-transport-regulation/",
+  "summary": "A bill introduced in the U.K. Parliament on November 4 includes a provision that potentially would streamline the government’s process for updating rules regarding the transportation of used fuel and radioactive waste.…",
+  "date": "2026-11-06T18:11+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.23
+ },
+ {
+  "title": "Korean companies partner with U.S. start-ups",
+  "link": "https://www.ans.org/news/2026-11-06/article-8562/korean-companies-partner-with-us-startups/",
+  "summary": "In recent months, much attention has been paid to the deal between the United States and South Korea involving the potential construction of eight new gigawatt-scale reactors. Outside of that spotlight, however,…",
+  "date": "2026-11-06T13:18+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 5.21
+ },
+ {
+  "title": "Best of October 2026",
+  "link": "https://www.volts.wtf/p/best-of-october-2026",
+  "summary": "Highlights from the eight conversations released last month.",
+  "date": "2026-11-06T16:21+00:00",
+  "source": "volts",
+  "sourceName": "Volts (newsletter, David Roberts)",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.85
+ },
+ {
+  "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
+  "link": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+  "summary": "In July 2026, U.S. imports of crude oil from Venezuela averaged 701,000 barrels per day (b/d), the most since May 2017, before decreasing to 655,000 b/d in August, according to data published in our Petroleum Supply…",
+  "date": "2026-11-06T14:00+00:00",
+  "source": "eia",
+  "sourceName": "EIA – Today in Energy",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.53
+ },
+ {
+  "title": "Duke Energy to stay course on data center-fueled growth plan after ‘historic’ election",
+  "link": "https://www.utilitydive.com/news/historic-election-night-wont-change-growth-focus-at-duke-energy-executi/873965/",
+  "summary": "The company’s large-load pipeline of 15.4 GW has remained virtually unchanged since the first quarter of 2026 as it pursues a $103 billion spending plan heavily focused on new natural gas generation.",
+  "date": "2026-11-06T18:00+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Voters gave a big middle finger to data centers",
+  "link": "https://www.canarymedia.com/articles/data-centers/data-center-voters-election-day",
+  "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Americans aren’t happy about the data center boom, and they made their displeasure pretty clear this Election…",
+  "date": "2026-11-06T17:19+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "transition"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Sempra expects 20% increase to Oncor’s spending plan, driven by load growth",
+  "link": "https://www.utilitydive.com/news/sempra-expects-20-increase-oncors-capex-plan-load-growth/874010/",
+  "summary": "“It's too soon to tell exactly” how the results of the midterm elections will impact Oncor, said CEO Allen Nye. “We continue to believe that both parties want a strong and growing Texas.”",
+  "date": "2026-11-06T16:10+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "When Commercial Demand Takes the Lead: Rethinking Grid Planning for a New Load Era",
+  "link": "https://www.powermag.com/when-commercial-demand-takes-the-lead-rethinking-grid-planning-for-a-new-load-era/",
+  "summary": "For decades, electric utilities have planned around a relatively predictable relationship between population growth, economic activity, weather and electricity consumption. Demand increased gradually, infrastructure…",
+  "date": "2026-11-06T15:47+00:00",
+  "source": "powermag",
+  "sourceName": "POWER Magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "tech"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Data centers don’t need special treatment to get power faster",
+  "link": "https://www.utilitydive.com/news/data-centers-grid-flexibility-tariffs-ercot-spp-pjm/833678/",
+  "summary": "Projects that make their demand more predictable, controllable and financially secure should have a clearer path to service, writes Seyed Madaeni, CEO and co-founder of Verse.",
+  "date": "2026-11-06T15:27+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Major Solar Power, Energy Storage Companies Merge in All-Stock Deal",
+  "link": "https://www.powermag.com/major-solar-power-energy-storage-companies-merge-in-all-stock-deal/",
+  "summary": "ARRAY Technologies, a provider of structural balance-of-system (SBOS) solutions for utility-scale solar, and Shoals Technologies Group, which supplies electrical balance-of-system (EBOS) equipment for utility-scale…",
+  "date": "2026-11-06T15:12+00:00",
+  "source": "powermag",
+  "sourceName": "POWER Magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Eversource’s financial risk eases as Revolution Wind hits full commercial operations: CEO",
+  "link": "https://www.utilitydive.com/news/eversources-revolution-wind-rate-case-earnings/873983/",
+  "summary": "Eversource Energy’s third-quarter income fell 22% year over year, to $346 million, driven in part by a lack of income from Aquarion, a water utility subsidiary the company sold in June.",
+  "date": "2026-11-06T14:44+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "DTE expands investment plan 30%, will sell unregulated subsidiary to fund growth",
+  "link": "https://www.utilitydive.com/news/dte-expands-5-year-electric-investment-plan-sells-unregulated-vantage/873974/",
+  "summary": "After the $3 billion sale of DTE Vantage, DTE “becomes a higher growth premium utility” and “a simpler business,” CEO Joi Harris told analysts Thursday. The company is also anticipating a push in the state legislature…",
+  "date": "2026-11-06T14:15+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "UK offshore wind build-out hinges on grid links and market reforms, says GlobalData",
+  "link": "https://www.energymonitor.ai/analyst-comment/uk-offshore-wind-grid-links-market-reforms/",
+  "summary": "UK power capacity is set to almost double by 2035, but offshore wind delivery depends on faster grid connections.",
+  "date": "2026-11-06T13:32+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 3.2
+ },
+ {
+  "title": "Sodium-ion batteries approach cost parity with LFP, with 70 GWh covered by supply agreements",
+  "link": "https://www.pv-magazine.com/2026/11/06/sodium-ion-batteries-approach-cost-parity-with-lfp-with-70-gwh-covered-by-supply-agreements/",
+  "summary": "Sodium-ion batteries are approaching cell-level cost parity with LFP technology, with supply agreements exceeding 70 GWh worldwide. Despite higher upfront costs, they could offer a 21% lower total cost of ownership over…",
+  "date": "2026-11-06T12:34+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "tech"
+  ],
+  "score": 2.56
  }
 ]
