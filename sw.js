@@ -3,9 +3,9 @@
 // (requests bypass the browser's HTTP cache, which GitHub Pages sets to 10 minutes).
 // Offline, or if the network is slow, the last saved copy is used.
 // Fonts and icons never change, so they come straight from the cache.
-const CACHE = "eh-v11";
+const CACHE = "eh-v12";
 const SHELL = [
-  "./", "index.html", "styles.css", "app.js", "energy-tab.js", "footprint-tab.js", "manifest.webmanifest",
+  "./", "index.html", "styles.css", "app.js", "energy-tab.js", "footprint-tab.js", "videos-tab.js", "manifest.webmanifest",
   "assets/icon.svg", "assets/icon-192.png", "assets/fonts/archivo.woff2", "assets/fonts/source-serif.woff2",
 ];
 const NETWORK_TIMEOUT = 4000;   // ms before falling back to the saved copy
@@ -34,6 +34,8 @@ function withTimeout(promise, ms) {
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  // Videos stream in byte ranges (206 responses), which the cache cannot store: let the browser fetch them directly.
+  if (url.pathname.endsWith(".mp4") || e.request.headers.has("range")) return;
   if (url.pathname.includes("/assets/")) {
     e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((hit) => hit || fromNetwork(e.request)));
     return;
