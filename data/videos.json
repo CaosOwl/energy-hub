@@ -7,58 +7,58 @@
       "title": "Nuclear energy: from splitting atoms to modern reactor designs",
       "topic": "nuclear",
       "date": "2026-12-18",
-      "duration": 1046,
+      "duration": 753,
       "file": "videos/nuclear-energy-explained.mp4",
       "poster": "videos/nuclear-energy-explained.jpg",
       "summary": "How fission and the chain reaction work, how a moderator, control rods and delayed neutrons keep it under control, and how the heat becomes electricity. Then the design evolution: Gen I prototypes, the Gen II fleet (PWR, BWR, CANDU, RBMK), decay heat and the lessons of Three Mile Island, Chernobyl and Fukushima, Gen III+ passive safety, SMRs, Gen IV fast and high-temperature reactors, and the fuel cycle up to Finland's Onkalo repository. Project statuses as of December 2026.",
-      "made": "Animated with Manim · narrated with ElevenLabs (Valerius)",
+      "made": "Animated with Manim · narrated with ElevenLabs (Philip)",
       "chapters": [
         {
           "t": 0,
           "title": "Introduction"
         },
         {
-          "t": 35,
+          "t": 27,
           "title": "Splitting the atom"
         },
         {
-          "t": 117,
+          "t": 89,
           "title": "Taming the chain reaction"
         },
         {
-          "t": 225,
+          "t": 166,
           "title": "From heat to electricity"
         },
         {
-          "t": 279,
+          "t": 209,
           "title": "Four generations of reactors"
         },
         {
-          "t": 364,
+          "t": 269,
           "title": "Generation II: today's fleet"
         },
         {
-          "t": 481,
+          "t": 351,
           "title": "Safety: decay heat and hard lessons"
         },
         {
-          "t": 591,
+          "t": 428,
           "title": "Generation III+: passive safety"
         },
         {
-          "t": 694,
+          "t": 502,
           "title": "Small modular reactors"
         },
         {
-          "t": 787,
+          "t": 572,
           "title": "Generation IV"
         },
         {
-          "t": 912,
+          "t": 658,
           "title": "Fuel cycle and waste"
         },
         {
-          "t": 992,
+          "t": 715,
           "title": "The big picture"
         }
       ]
@@ -68,58 +68,58 @@
       "title": "The layers of the energy market",
       "topic": "markets",
       "date": "2026-12-15",
-      "duration": 598,
+      "duration": 433,
       "file": "videos/energy-market-layers.mp4",
       "poster": "videos/energy-market-layers.jpg",
       "summary": "What sits behind the one price you pay per kilowatt-hour, using European electricity as the example: the regulated grid, forwards and futures, the day-ahead auction and the merit order, bidding zones, market coupling and redispatch, intraday trading, balancing reserves and the imbalance price, capacity markets, the gas, CO₂ and certificate markets that feed in, and how it all ends up on your bill.",
-      "made": "Animated with Manim · narrated with ElevenLabs (Valerius)",
+      "made": "Animated with Manim · narrated with ElevenLabs (Philip)",
       "chapters": [
         {
           "t": 0,
           "title": "Introduction"
         },
         {
-          "t": 28,
+          "t": 20,
           "title": "The physical chain"
         },
         {
-          "t": 77,
+          "t": 55,
           "title": "Trading across time"
         },
         {
-          "t": 101,
+          "t": 75,
           "title": "Forwards & futures"
         },
         {
-          "t": 157,
+          "t": 113,
           "title": "Day-ahead auction"
         },
         {
-          "t": 230,
+          "t": 168,
           "title": "Grid limits & cross-border"
         },
         {
-          "t": 302,
+          "t": 218,
           "title": "Intraday trading"
         },
         {
-          "t": 346,
+          "t": 251,
           "title": "Balancing & reserves"
         },
         {
-          "t": 402,
+          "t": 290,
           "title": "Capacity & reserve auctions"
         },
         {
-          "t": 471,
+          "t": 339,
           "title": "Markets next door"
         },
         {
-          "t": 513,
+          "t": 369,
           "title": "Retail: your bill"
         },
         {
-          "t": 550,
+          "t": 396,
           "title": "The whole stack"
         }
       ]
