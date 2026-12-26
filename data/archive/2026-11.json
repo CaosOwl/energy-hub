@@ -3123,5 +3123,343 @@
    "tech"
   ],
   "score": 2.57
+ },
+ {
+  "title": "OPG set to revise timeline and cost of first SMR unit",
+  "link": "https://www.world-nuclear-news.org/articles/opg-to-revise-timeline-and-cost-of-first-smr-unit",
+  "summary": "The first of four BWRX-300 small modular reactors under construction at the Darlington New Nuclear Project will not be completed within the previously planned timeline or cost, Ontario Power Generation has said.",
+  "date": "2026-11-11T16:03+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 9.66
+ },
+ {
+  "title": "Russia proposes carbon credits framework for SMRs",
+  "link": "https://www.world-nuclear-news.org/articles/russia-proposes-carbon-credits-framework-for-smrs",
+  "summary": "An international methodology to allow small modular reactors to qualify for carbon credits under the terms of the Paris Agreement has been proposed to the UN's climate/COP secretariat by Russia's state nuclear…",
+  "date": "2026-11-11T12:54+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "transition"
+  ],
+  "score": 9.64
+ },
+ {
+  "title": "Dome installed at Pakistan's Chashma unit 5",
+  "link": "https://www.world-nuclear-news.org/articles/dome-installed-at-pakistans-chashma-unit-5",
+  "summary": "The inner safety dome has been installed on the containment building of unit 5 at the Chashma nuclear power plant site in Pakistan.",
+  "date": "2026-11-11T16:38+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.04
+ },
+ {
+  "title": "Study analyses economic impact of Greek nuclear power plant",
+  "link": "https://www.world-nuclear-news.org/articles/study-analyses-economic-impact-of-greek-nuclear-power-plant",
+  "summary": "The construction of a 1,600 MW nuclear power plant could contribute about EUR4.5 billion (USD5 billion) to Greece's gross domestic product over the full construction period, according to a new study.",
+  "date": "2026-11-11T11:17+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.01
+ },
+ {
+  "title": "Strength and leak tests completed for Akkuyu 1 containment",
+  "link": "https://www.world-nuclear-news.org/articles/strength-and-leak-tests-completed-for-akkuyu-1-containment",
+  "summary": "The air pressure was increased during pre-launch tests, which lasted eight days, to check the strength and leak tightness of the internal containment building for Akkuyu nuclear power plant's first unit.",
+  "date": "2026-11-11T10:33+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.01
+ },
+ {
+  "title": "Constellation pursues hybrid capacity contracts alongside nuclear uprates",
+  "link": "https://www.utilitydive.com/news/constellation-pursues-hybrid-nuclearcapacity-contracts-alongside-uprates/874408/",
+  "summary": "The offering gives Constellation “a new way to pair the existing fleet with incremental capacity” by adding batteries, generation and demand response, CEO Joe Dominguez said.",
+  "date": "2026-11-11T17:07+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 4.03
+ },
+ {
+  "title": "The federal permitting bill has been updated. What changed?",
+  "link": "https://www.volts.wtf/p/the-federal-permitting-bill-has-been",
+  "summary": "A(nother) conversation with Daniel Palken.",
+  "date": "2026-11-11T15:57+00:00",
+  "source": "volts",
+  "sourceName": "Volts (newsletter, David Roberts)",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.86
+ },
+ {
+  "title": "No home left behind: Scaling VPP participation while maintaining customer control",
+  "link": "https://www.utilitydive.com/news/no-home-left-behind-scaling-vpp-participation-while-maintaining-customer-c/873474/",
+  "summary": "Utilities that redesign demand response and virtual power plant programs around how customers actually behave will be the ones to boost participation and system flexibility, writes Uplight’s Gisela Glandt.",
+  "date": "2026-11-11T16:07+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "California orders utilities to develop joint DER orchestration framework",
+  "link": "https://www.utilitydive.com/news/california-orders-utilities-to-develop-joint-der-orchestration-framework/874355/",
+  "summary": "The October order also directed PG&E, SCE and SDG&E to “more explicitly” consider flexible demand, a move one regulator said could reduce interconnection delays.",
+  "date": "2026-11-11T12:47+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Closing the gap: Turning mine site data into faster, better decisions",
+  "link": "https://www.energymonitor.ai/partner-content/closing-the-gap-turning-mine-site-data-into-faster-better-decisions/",
+  "summary": "The value of connected mining is not defined by the volume of data generated, but by the quality of decisions and actions that data enables.",
+  "date": "2026-11-11T12:02+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Closing the gap: Turning mine site data into faster, better decisions",
+  "link": "https://www.energymonitor.ai/partner-content/closing-the-gap-turning-mine-site-data-into-faster-better-decisions-2/",
+  "summary": "The value of connected mining is not defined by the volume of data generated, but by the quality of decisions and actions that data enables.",
+  "date": "2026-11-11T12:02+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "FERC’s LaCerte weighs in on midterms, PJM and utility monopolies",
+  "link": "https://www.utilitydive.com/news/ferc-lacerte-midterms-pjm-utility/874353/",
+  "summary": "“The only way we're going to get out of the affordability mess is by building more things,” said David LaCerte, a commissioner at the agency.",
+  "date": "2026-11-11T10:37+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "Cat-Scratch Fervo",
+  "link": "https://newsletter.doomberg.com/p/cat-scratch-fervo",
+  "summary": "Will a premature IPO lead to an alternative energy mauling?",
+  "date": "2026-11-11T10:02+00:00",
+  "source": "doomberg",
+  "sourceName": "Doomberg (newsletter)",
+  "access": "partial",
+  "region": "global",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.2
+ },
+ {
+  "title": "Sustained demand",
+  "link": "https://www.pv-magazine.com/2026/11/11/sustained-demand/",
+  "summary": "Since 2025, solar in the United States has faced a raft of policy changes affecting everything from procurement to final energy prices. Nonetheless, demand remains strong and the industry is finding ways to adapt, as…",
+  "date": "2026-11-11T17:00+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.58
+ },
+ {
+  "title": "Austria’s solar and storage rebates exhausted in 29 seconds",
+  "link": "https://www.pv-magazine.com/2026/11/11/austrias-solar-and-storage-rebates-exhausted-in-29-seconds/",
+  "summary": "Austria’s third and final funding round for solar and storage in 2026 attracted more than 41,000 applications, but only 7,007 received approval. Funding for the smallest PV systems was exhausted within 29 seconds of the…",
+  "date": "2026-11-11T15:10+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "German utility plans 30 MWh zinc-bromine BESS",
+  "link": "https://www.pv-magazine.com/2026/11/11/german-utility-plans-30-mwh-zinc-bromine-bess/",
+  "summary": "Stadtwerke Gaggenau and Capac AG are planning a €15.2 million ($16.8 million) project featuring US manufacturer Eos’ stackable zinc-bromine battery technology, with construction due to begin in 2027 and commissioning…",
+  "date": "2026-11-11T15:08+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Saudi Arabia launches 1.9 GW PV tender",
+  "link": "https://www.pv-magazine.com/2026/11/11/saudi-arabia-launches-1-9-gw-pv-tender/",
+  "summary": "Saudi authorities have announced a request for qualification for 1.8 GW of solar capacity across two projects in the eigth round of Saudi Arabia’s renewable energy procurement program. The post Saudi Arabia launches 1.9…",
+  "date": "2026-11-11T14:57+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Advansor installs 1.2 MW of CO₂ heat pumps at Swedish retailer",
+  "link": "https://www.pv-magazine.com/2026/11/11/advansor-installs-1-2-mw-of-co%e2%82%82-heat-pumps-at-swedish-retailer/",
+  "summary": "Danish manufacturer Advansor said two of its plug-and-play ValueBox heat pumps, each with a heating capacity of 600 kW, will provide heating for an entire retail building. The outdoor units feature factory-assembled…",
+  "date": "2026-11-11T14:36+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "CASC completes maiden flight of solar-powered UAV in China",
+  "link": "https://www.pv-magazine.com/2026/11/11/casc-completes-maiden-flight-of-solar-powered-uav-in-china/",
+  "summary": "China Aerospace Science and Technology Corp. (CASC) has completed the maiden flight of its Light Cavalry solar-powered unmanned aerial vehicle (UAV). The aircraft has an 8-meter wingspan and is designed to fly…",
+  "date": "2026-11-11T13:29+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "The PPA market has a flexibility problem, hybrid PPAs are part of the answer",
+  "link": "https://www.pv-magazine.com/2026/11/11/the-ppa-market-has-a-flexibility-problem-hybrid-ppas-are-part-of-the-answer/",
+  "summary": "With hybrid PPAs such as solar-plus-BESS models commanding premiums, the case is obvious. But risk remains part of a complex problem for further growth in the market, writes Paolo Grossi. The post The PPA market has a…",
+  "date": "2026-11-11T13:19+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Agrivoltaics can increase profitability of indoor farming agrotunnels",
+  "link": "https://www.pv-magazine.com/2026/11/11/agrivoltaics-can-increase-profitability-of-indoor-farming-agrotunnels/",
+  "summary": "Researchers at Canada's Western University have found that PV-powered indoor farming agrotunnels could achieve returns on investment of up to 499%, with payback periods of less than three years. Their analysis covered…",
+  "date": "2026-11-11T12:06+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Paris leads EU capitals for rooftop solar generation potential",
+  "link": "https://www.pv-magazine.com/2026/11/11/paris-leads-eu-capitals-for-rooftop-solar-generation-potential/",
+  "summary": "Research from Greece on rooftop PV potential across the EU's 27 capital cities identifies Paris, Budapest and Warsaw as having the highest annual generation potential, while highlighting cloud cover as the largest…",
+  "date": "2026-11-11T12:04+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Singulus signs SpaceX deal for heterojunction solar cell line",
+  "link": "https://www.pv-magazine.com/2026/11/11/singulus-signs-spacex-deal-for-heterojunction-solar-cell-line/",
+  "summary": "SpaceX is lining up heterojunction (HJT) solar cell manufacturing equipment from a German supplier to make cells for its satellites in Texas. The post Singulus signs SpaceX deal for heterojunction solar cell line…",
+  "date": "2026-11-11T10:05+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.56
  }
 ]
