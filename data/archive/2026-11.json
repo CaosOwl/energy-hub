@@ -2960,5 +2960,50 @@
    "tech"
   ],
   "score": 2.57
+ },
+ {
+  "title": "NRC issues construction permit for Dow/X-energy Long Mott project",
+  "link": "https://www.ans.org/news/2026-11-10/article-8573/nrc-issues-construction-permit-for-dowxenergy-long-mott-project/",
+  "summary": "The Nuclear Regulatory Commission has approved Dow’s construction permit application for its Long Mott Generating Station in Seadrift, Texas, which would include four X-energy Xe-100 reactors.",
+  "date": "2026-11-10T21:00+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 8.36
+ },
+ {
+  "title": "Atomic spectroscopy used to resolve one nuclear size anomaly and reveal another",
+  "link": "https://www.ans.org/news/2026-11-10/article-8572/atomic-spectroscopy-used-to-resolve-one-nuclear-size-anomaly-and-reveal-another/",
+  "summary": "Researchers have used a new approach to measure differences in the sizes of atomic nuclei, resolving a longstanding discrepancy while uncovering a new finding that current nuclear theories cannot fully explain. The size…",
+  "date": "2026-11-10T20:11+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.22
+ },
+ {
+  "title": "Another novel nuclear project gets green light to start construction",
+  "link": "https://www.canarymedia.com/articles/nuclear/novel-nuclear-project-green-light-construction",
+  "summary": "The United States just cleared another novel nuclear energy project to begin construction. On Monday, the U.S. Nuclear Regulatory Commission approved a joint application by X-energy and Dow Chemical to build four Xe-100…",
+  "date": "2026-11-10T20:30+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear",
+   "markets",
+   "transition"
+  ],
+  "score": 4.82
  }
 ]
