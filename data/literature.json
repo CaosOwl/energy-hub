@@ -1654,7 +1654,7 @@
       "venue": "ETH Zurich and PSI white paper, June 2026",
       "stance": "Nuclear Depends",
       "stance_note": "Turns on reactor price, cost of money and state support.",
-      "finding": "At 8% financing, new reactors are too expensive in most of four models. At 5% and CHF 5,000 per kW the models build 2.6 to 4.9 GW; at CHF 12,000 per kW three of the four build none. Average 2050 wholesale prices are about the same, €44 to 45 per MWh, with or without new reactors.",
+      "finding": "At 8% financing with no state support, new reactors are too expensive in most model results. With state support, three of four models still build some at 8% if a plant costs CHF 5,000 per kW. With support and risk-sharing (5%), the models build 2.6 to 4.9 GW at CHF 5,000; at CHF 12,000 per kW three of the four build none. Average 2050 wholesale prices are about the same, €44 to 45 per MWh, with or without new reactors.",
       "why": "The most direct recent evidence for Switzerland.",
       "nuclear": true,
       "tags": [
@@ -1665,8 +1665,8 @@
         "Four energy models, 2050, net-zero CO2.",
         "Renewable generation target of 45 TWh.",
         "Reactors at CHF 5,000 to 8,000 per kW, or 12,000 as in recent European and US projects.",
-        "Money at an 8% market rate, or 5% if the state takes on some of the risk.",
-        "Without new nuclear, net winter imports of 5.4 to 12.4 TWh."
+        "Money at an 8% market rate, or 5% if the state takes on some of the risk. Political support for reactors is a separate switch from the cost of money.",
+        "Without new nuclear, winter imports of 5.4 to 12.4 TWh."
       ],
       "url": "https://www.psi.ch/en/news/media-releases/when-new-nuclear-power-plants-are-worth-it-in-switzerland",
       "open": "https://doi.org/10.3929/ethz-c-000801809",
@@ -1933,7 +1933,7 @@
       "venue": "Energy, vol. 360",
       "stance": "Nuclear Depends",
       "stance_note": "Nuclear competes if capital costs stay moderate and financing is good.",
-      "finding": "Nuclear is viable in most scenarios with stable or moderately rising capital costs, and financing is decisive. With up to 8 GW by 2050, imports nearly halve, system cost is up to €8 billion lower, storage needs fall 42%, curtailment 35% and land use 25%.",
+      "finding": "Nuclear is viable in most scenarios with stable or moderately rising capital costs, and financing is decisive. With up to 8 GW by 2050, system cost is up to €8 billion lower, storage needs fall by up to 42%, curtailment by about 35% and land use by about 25%. For imports the paper gives two figures: up to 22% lower in its results, up to about 50% in its abstract and conclusions.",
       "why": "Peer-reviewed Italian modelling that says what its result depends on.",
       "nuclear": true,
       "tags": [
@@ -1942,7 +1942,7 @@
       "assumptions": [
         "Nuclear limited to 8 GW by 2050.",
         "An open-source energy model of Italy with several regions, including the reactor fuel cycle.",
-        "Only the abstract and repository record were read."
+        "Read through automatic summaries; the pages on imports and conclusions were checked directly."
       ],
       "checked": "summary",
       "doi": "10.1016/j.energy.2026.141475",
