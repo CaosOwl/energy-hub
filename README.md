@@ -13,7 +13,7 @@ A personal, phone-installable reader for energy news with a nuclear focus, a rea
 | **Glossary** | Terms by category and level, "learned" tracking, flashcards, add/edit on the phone. | `data/glossary.json` |
 | **Models** | Compare up to three major energy outlooks (IEA, BNEF, DNV, IPCC and others) on 2050 metrics, electricity mix, warming and achievability, with your own likelihood score. Each model links to its original report and has an Assumptions and an Authors tab. | `data/scenarios.json` |
 | **IPCC** | Every IPCC assessment report and the energy-relevant special reports by year, with main messages and a link to the report. | `data/ipcc.json` |
-| **Literature** | Assessments, meta-studies, reviews and landmark papers on energy system modelling, grouped by theme, with a nuclear-relevant filter. | `data/literature.json` |
+| **Literature** | Assessments, meta-studies, reviews and landmark papers on energy system modelling, grouped by theme, with a nuclear-relevant filter and a position filter (Nuclear, No Nuclear, Nuclear Depends). | `data/literature.json` |
 | **Videos** | Animated explainers (and links to videos elsewhere), filterable by topic, with chapters that jump to the right moment. Remembers where you stopped and what you finished. | `data/videos.json` + `videos/` |
 | **Sources** | Every source grouped by access (fetched / headlines only / visit directly / paid), with live feed status. | `data/sources.json` |
 
@@ -35,6 +35,7 @@ After that, the workflow runs every 3 hours and on every push.
 - **Companies:** edit `data/companies.json`. `stage` is one of `concept`, `design`, `licensing`, `construction`, `critical`, `experiment`, `operating`. Add `"swiss": true` to tag a Swiss link.
 - **Glossary:** edit `data/glossary.json` directly, or edit in the app and use **Export** to download the merged file, then replace `data/glossary.json` with it.
 - **Literature:** edit `data/literature.json`. Each item needs `category` (one of the ids in `categories`), `type`, `title`, `authors`, `year`, `venue`, `finding`, `why`; always give a `doi` or `url` so the entry links to the original. `assumptions` (a list of sentences), `checked` (`full`, `summary` or `outline`: how closely the assumptions were checked against the study), `group` (a short note on the authors), `open` (link to a free version), `nuclear: true` and `perspective` are optional.
+  - **Position tag:** every source added from a video must carry `stance`, exactly one of `Nuclear` (recommends or defends new reactors), `No Nuclear` (finds a cheaper route without them, excludes them or argues against them) or `Nuclear Depends` (turns on the assumptions, or takes no side), plus a one-line `stance_note` giving the reason.
 - **Models:** edit `data/scenarios.json`. `assumptions`, `checked` and `group` work as in the literature file.
 - **IPCC reports:** edit `data/ipcc.json`. Each report has `year`, `released`, `kind` (`assessment`, `synthesis`, `special`, `upcoming`), `title`, `url`, `messages` (a list), and optional `attribution`, `energy` and `impact`.
 - **Literature:** edit `data/literature.json`. Each item needs `category` (one of the ids in `categories`), `type`, `title`, `authors`, `year`, `venue`, `finding`, `why`; `doi` or `url`, `nuclear: true` and `perspective` are optional.

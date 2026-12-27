@@ -258,6 +258,7 @@ main { max-width: 760px; margin: 0 auto; padding: 14px 16px 24px; outline: none;
 .badge { font-size: .74rem; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
 .badge.type { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); }
 .badge.nuc { color: var(--ink); border-color: var(--nuclear); background: color-mix(in srgb, var(--nuclear) 16%, transparent); }
+.badge.stance { color: var(--ink); font-weight: 600; border-color: var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); }
 .paper .finding { margin: 9px 0 0; font: 400 .97rem/1.5 var(--read); max-width: 70ch; }
 .paper .why { margin: 6px 0 0; font-size: .85rem; color: var(--muted); max-width: 70ch; }
 

@@ -3,6 +3,79 @@
   "about": "Animated explainers on energy topics, collected in one place. Tap a chapter to jump straight to it; the app remembers where you stopped.",
   "videos": [
     {
+      "id": "nuclear-or-not-studies",
+      "title": "Nuclear or not: what the studies assume",
+      "topic": "nuclear",
+      "date": "2026-12-27",
+      "duration": 854,
+      "file": "videos/nuclear-studies.mp4",
+      "poster": "videos/nuclear-studies.jpg",
+      "summary": "Nine widely discussed studies for and against new reactors, the assumptions that split them, and a small model testing which ones flip the answer. Its sources are in Literature under 'Nuclear or not'.",
+      "made": "Animated with Manim · narrated with ElevenLabs (Philip)",
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Introduction"
+        },
+        {
+          "t": 24,
+          "title": "The map"
+        },
+        {
+          "t": 58,
+          "title": "MIT"
+        },
+        {
+          "t": 140,
+          "title": "France (RTE)"
+        },
+        {
+          "t": 213,
+          "title": "Frontier (Australia)"
+        },
+        {
+          "t": 292,
+          "title": "CSIRO"
+        },
+        {
+          "t": 368,
+          "title": "Same country"
+        },
+        {
+          "t": 395,
+          "title": "Oxford"
+        },
+        {
+          "t": 459,
+          "title": "Berlin"
+        },
+        {
+          "t": 522,
+          "title": "Jacobson"
+        },
+        {
+          "t": 559,
+          "title": "Princeton"
+        },
+        {
+          "t": 603,
+          "title": "ETH & PSI"
+        },
+        {
+          "t": 658,
+          "title": "Side by side"
+        },
+        {
+          "t": 700,
+          "title": "Our own test"
+        },
+        {
+          "t": 802,
+          "title": "Five questions"
+        }
+      ]
+    },
+    {
       "id": "nuclear-energy-explained",
       "title": "Nuclear energy: from splitting atoms to modern reactor designs",
       "topic": "nuclear",
