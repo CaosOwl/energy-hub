@@ -58,7 +58,7 @@
     feed: { q: "", topic: "all", sort: "score", shown: PAGE },
     co: { q: "", kind: "all", stage: "all" },
     gl: { q: "", cat: "all", level: 0, hideLearned: false },
-    lit: { q: "", cat: "all", sort: "category", nuclear: false },
+    lit: { q: "", cat: "all", stance: "all", sort: "category", nuclear: false },
     scen: { scenarios: [], metrics: [] },
     ipcc: { about: "", updated: "", home: "", reports: [] },
     ip: { kind: "all", order: "newest" },
@@ -552,25 +552,31 @@
 
   // ---------- LITERATURE ----------
   const paperLink = (p) => p.doi ? "https://doi.org/" + p.doi : p.url || "https://scholar.google.com/scholar?q=" + encodeURIComponent(p.title);
+  // Position on nuclear in the mix. Every source that comes from a video carries one of these.
+  const STANCES = { "Nuclear": "nuclear", "No Nuclear": "transition", "Nuclear Depends": "tech" };
+  const stanceBadge = (s) => `<span class="badge stance c-${STANCES[s] || "general"}">${esc(s)}</span>`;
   function paperHTML(p) {
     return `<article class="paper">
       <h3><a href="${esc(paperLink(p))}" target="_blank" rel="noopener">${esc(p.title)}</a></h3>
       <div class="cite"><em>${esc(p.year)}</em> ${esc(String(p.authors).replace(/\.$/, ""))}. ${esc(p.venue)}</div>
-      <div class="badges"><span class="badge type">${esc(p.type)}</span>${p.nuclear ? '<span class="badge nuc">Nuclear-relevant</span>' : ""}${p.perspective ? `<span class="badge">${esc(p.perspective)}</span>` : ""}</div>
+      <div class="badges"><span class="badge type">${esc(p.type)}</span>${p.stance ? stanceBadge(p.stance) : p.nuclear ? '<span class="badge nuc">Nuclear-relevant</span>' : ""}${p.perspective ? `<span class="badge">${esc(p.perspective)}</span>` : ""}</div>
       <p class="finding">${highlight(esc(p.finding))}</p>
       <p class="why">Why it matters: ${esc(p.why)}</p>
+      ${p.stance_note ? `<p class="why">Why tagged ${esc(p.stance)}: ${esc(p.stance_note)}</p>` : ""}
       <div class="card-actions"><a href="${esc(paperLink(p))}" target="_blank" rel="noopener">Read the original</a><button class="link" data-paper="${esc(p.id)}" data-tab="assumptions">Assumptions</button><button class="link" data-paper="${esc(p.id)}" data-tab="authors">Authors</button></div>
     </article>`;
   }
   function renderLiterature() {
-    const L = state.literature, { q, cat, sort, nuclear } = state.lit;
+    const L = state.literature, { q, cat, stance, sort, nuclear } = state.lit;
     $("#lit-about").textContent = L.items.length ? `${L.about} Last updated ${L.updated}.` : "";
     $("#lit-cat").innerHTML = chip("data-cat", "all", "All", cat === "all", L.items.length) +
       L.categories.map((c) => chip("data-cat", c.id, c.label, cat === c.id, L.items.filter((i) => i.category === c.id).length)).join("");
+    $("#lit-stance").innerHTML = chip("data-stance", "all", "Any stance", stance === "all") +
+      Object.entries(STANCES).map(([s, c]) => chip("data-stance", s, s, stance === s, L.items.filter((i) => i.stance === s).length, c)).join("");
     const ql = q.toLowerCase();
     const items = L.items.filter((p) =>
-      (cat === "all" || p.category === cat) && (!nuclear || p.nuclear) &&
-      (!ql || [p.title, p.authors, p.venue, p.finding, p.why, p.type, (p.tags || []).join(" ")].join(" ").toLowerCase().includes(ql)));
+      (cat === "all" || p.category === cat) && (stance === "all" || p.stance === stance) && (!nuclear || p.nuclear) &&
+      (!ql || [p.title, p.authors, p.venue, p.finding, p.why, p.type, p.stance, p.stance_note, (p.tags || []).join(" ")].join(" ").toLowerCase().includes(ql)));
     const box = $("#lit-list");
     if (!items.length) {
       box.innerHTML = `<ul class="grid">${L.items.length ? empty("No studies match", "Clear a filter to see more.") : empty("No literature loaded", "Add entries to <code>data/literature.json</code>.")}</ul>`;
@@ -588,6 +594,7 @@
   }
   $("#lit-search").addEventListener("input", (e) => { state.lit.q = e.target.value.trim(); renderLiterature(); });
   $("#lit-cat").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) { state.lit.cat = b.dataset.cat; renderLiterature(); } });
+  $("#lit-stance").addEventListener("click", (e) => { const b = e.target.closest("[data-stance]"); if (b) { state.lit.stance = b.dataset.stance; renderLiterature(); } });
   $("#lit-sort").addEventListener("click", (e) => {
     const b = e.target.closest("[data-sort]"); if (!b) return;
     state.lit.sort = b.dataset.sort; segOn($("#lit-sort"), b); renderLiterature();
@@ -626,7 +633,7 @@
     const p = state.literature.items.find((x) => x.id === id); if (!p) return;
     detailSheet({
       title: p.title, cite: `<em>${esc(p.year)}</em> ${esc(p.venue)}`, file: "data/literature.json",
-      summary: `<p>${highlight(esc(p.finding))}</p><p class="muted">Why it matters: ${esc(p.why)}</p>`,
+      summary: `${p.stance ? `<p>${stanceBadge(p.stance)} <span class="muted">${esc(p.stance_note || "")}</span></p>` : ""}<p>${highlight(esc(p.finding))}</p><p class="muted">Why it matters: ${esc(p.why)}</p>`,
       assumptions: p.assumptions, checked: p.checked, byline: String(p.authors).replace(/\.$/, ""), group: p.group,
       url: paperLink(p), open: p.open, linkLabel: "Read the original",
     }, tab, (t) => openPaper(id, t));

@@ -1,8 +1,13 @@
 {
   "title": "Energy system modelling for the energy transition",
-  "updated": "2026-11-15",
-  "about": "Curated high-quality literature: assessment reports, meta-studies, systematic reviews, model intercomparisons, methodological standards and landmark modelling studies. Key findings are short paraphrases; read the originals before citing. Each entry links to the original and lists its main assumptions and who wrote it.",
+  "updated": "2026-12-27",
+  "about": "Curated high-quality literature: assessment reports, meta-studies, systematic reviews, model intercomparisons, methodological standards and landmark modelling studies. Key findings are short paraphrases; read the originals before citing. Each entry links to the original and lists its main assumptions and who wrote it. The 'Nuclear or not' group also holds advocacy and think-tank pieces, labelled as such.",
   "categories": [
+    {
+      "id": "nuclear-debate",
+      "label": "Nuclear or not",
+      "blurb": "The sources behind the video of the same name. Each is tagged Nuclear, No Nuclear or Nuclear Depends, with the reason for the tag."
+    },
     {
       "id": "assessments",
       "label": "Assessments & scenario databases",
@@ -948,7 +953,7 @@
     },
     {
       "id": "way-2022",
-      "category": "accuracy",
+      "category": "nuclear-debate",
       "type": "Forecasting study",
       "title": "Empirically grounded technology forecasts and the energy transition",
       "authors": "Way, R., Ives, M.C., Mealy, P., Farmer, J.D.",
@@ -975,7 +980,9 @@
         "The system model is deliberately simple: global, with no detailed grid, hourly balancing or regional detail.",
         "Non-energy emissions (e.g. agriculture) are assumed to be brought under control separately for the 1.5 °C statement."
       ],
-      "group": "Rupert Way, Matthew Ives, Penny Mealy and J. Doyne Farmer at the Institute for New Economic Thinking, Oxford Martin School, and the Smith School, University of Oxford. Farmer's complexity-economics group specialises in empirical technology forecasting."
+      "group": "Rupert Way, Matthew Ives, Penny Mealy and J. Doyne Farmer at the Institute for New Economic Thinking, Oxford Martin School, and the Smith School, University of Oxford. Farmer's complexity-economics group specialises in empirical technology forecasting.",
+      "stance": "No Nuclear",
+      "stance_note": "Finds a nuclear-led transition far more expensive than a fast renewable one."
     },
     {
       "id": "lopez-2025",
@@ -1027,7 +1034,7 @@
     },
     {
       "id": "sepulveda-2018",
-      "category": "landmark",
+      "category": "nuclear-debate",
       "type": "Modelling study",
       "title": "The Role of Firm Low-Carbon Electricity Resources in Deep Decarbonization of Power Generation",
       "authors": "Sepulveda, N.A., Jenkins, J.D., de Sisternes, F.J., Lester, R.K.",
@@ -1053,11 +1060,13 @@
         "Transmission between regions is fixed, not optimised.",
         "The model year and discount rate are not stated in the main text read here."
       ],
-      "group": "Nestor Sepulveda and Richard Lester (MIT Nuclear Science and Engineering), Jesse Jenkins (MIT Institute for Data, Systems, and Society) and Fernando de Sisternes (MIT Center for Energy and Environmental Policy Research). The same team built the GenX model, later used in the MIT and NEA nuclear studies."
+      "group": "Nestor Sepulveda and Richard Lester (MIT Nuclear Science and Engineering), Jesse Jenkins (MIT Institute for Data, Systems, and Society) and Fernando de Sisternes (MIT Center for Energy and Environmental Policy Research). The same team built the GenX model, later used in the MIT and NEA nuclear studies.",
+      "stance": "Nuclear",
+      "stance_note": "Keeps firm low-carbon power, which also counts gas with carbon capture and bioenergy, not only nuclear."
     },
     {
       "id": "sepulveda-2021",
-      "category": "landmark",
+      "category": "nuclear-debate",
       "type": "Modelling study",
       "title": "The design space for long-duration energy storage in decarbonized power systems",
       "authors": "Sepulveda, N.A., Jenkins, J.D., Edington, A., Mallapragada, D.S., Lester, R.K.",
@@ -1080,7 +1089,9 @@
         "Thresholds found: energy capacity cost below about USD 20/kWh for a 10% system-cost saving, below 10 to displace nuclear, below 1 to displace all firm options.",
         "The press summary read here does not give the emission limit or discount rate; see the paper."
       ],
-      "group": "Nestor Sepulveda, Aurora Edington, Dharik Mallapragada and Richard Lester at MIT (MIT Energy Initiative and Nuclear Science and Engineering), with Jesse Jenkins (Princeton). The same group as the 2018 firm-power paper."
+      "group": "Nestor Sepulveda, Aurora Edington, Dharik Mallapragada and Richard Lester at MIT (MIT Energy Initiative and Nuclear Science and Engineering), with Jesse Jenkins (Princeton). The same group as the 2018 firm-power paper.",
+      "stance": "Nuclear Depends",
+      "stance_note": "Storage could push out nuclear, but only if it becomes very cheap."
     },
     {
       "id": "davis-2018",
@@ -1351,6 +1362,324 @@
         "UNEP's website could not be read while compiling this entry, so check the report for exact figures and the cut-off date."
       ],
       "group": "Published annually by the UN Environment Programme with the UNEP Copenhagen Climate Centre, written by an international team of scientists from modelling institutes and reviewed by a steering committee."
+    },
+    {
+      "id": "rte-2021",
+      "category": "nuclear-debate",
+      "type": "National scenarios",
+      "title": "Futurs énergétiques 2050 (Energy Pathways to 2050): executive summary",
+      "authors": "RTE (Réseau de Transport d'Électricité)",
+      "year": 2021,
+      "venue": "RTE report",
+      "stance": "Nuclear",
+      "stance_note": "Finds that new reactors lower the system cost, as long as their money is not much dearer.",
+      "finding": "Compares six French power systems for 2050. Paths with new reactors come out about €10 billion a year cheaper than comparable all-renewable ones, although renewable electricity is cheaper per MWh (about €46 against €67).",
+      "why": "A grid operator's whole-system comparison, counting networks, storage and backup as well as generation.",
+      "nuclear": true,
+      "tags": [
+        "France",
+        "system costs"
+      ],
+      "assumptions": [
+        "Six systems: three 100% renewable, three with new reactors supplying about a quarter to half of the power.",
+        "Cost of money: 4%.",
+        "The advantage disappears if reactors pay 3 points more for capital than renewables do.",
+        "Only decarbonised gas (hydrogen, biomethane); paths with little or no new nuclear need about 30 GW of new plants to burn it, running rarely.",
+        "France starts with a large reactor fleet and an industry built around it."
+      ],
+      "url": "https://vie-publique.fr/files/rapports/fichiers_joints/282232-resume-executif.pdf",
+      "checked": "summary",
+      "group": "RTE operates France's electricity transmission grid."
+    },
+    {
+      "id": "frontier-2024",
+      "category": "nuclear-debate",
+      "type": "Consultancy study",
+      "title": "Report 2: Economic analysis of including nuclear power in the NEM",
+      "authors": "Frontier Economics",
+      "year": 2024,
+      "venue": "Frontier Economics, December 2024",
+      "stance": "Nuclear",
+      "stance_note": "Argues that an Australian grid with reactors is cheaper.",
+      "finding": "About 13 GW of reactors cuts summed system costs to 2051 by about a quarter at either demand forecast (A$594bn to A$446bn, or A$437bn to A$331bn). The widely quoted 44% saving compares the lower-demand nuclear case with the higher-demand base case.",
+      "why": "The main recent case for nuclear in Australia, and an example of how much a headline depends on which cases are compared.",
+      "nuclear": true,
+      "tags": [
+        "Australia",
+        "system costs"
+      ],
+      "assumptions": [
+        "Reactors cost A$10,000 per kW, improving 1% a year; the first runs in 2036.",
+        "Reactor capital is spread over 50 years while totals stop in 2051; the Clean Energy Council argues this leaves much of the bill outside.",
+        "Demand follows the grid operator's 2024 Step Change forecast or its lower Progressive one.",
+        "Existing coal plants run longer, until reactors replace them.",
+        "Covers the eastern grid (NEM) only."
+      ],
+      "url": "https://www.frontier-economics.com.au/wp-content/uploads/2024/12/Report-2-Nuclear-power-analysis-Final-STC.pdf",
+      "checked": "summary",
+      "group": "Economics consultancy. The Coalition, then in opposition, released the modelling; Frontier says it funded and directed the work itself."
+    },
+    {
+      "id": "cec-2024",
+      "category": "nuclear-debate",
+      "type": "Industry briefing",
+      "title": "Analysis of Frontier Economics' 'Economic analysis of including nuclear power in the NEM'",
+      "authors": "Clean Energy Council",
+      "year": 2024,
+      "venue": "Briefing note, December 2024",
+      "stance": "No Nuclear",
+      "stance_note": "Disputes the case for reactors; written by a renewables industry body.",
+      "finding": "Argues that Frontier's saving rests on lower assumed demand, coal running longer and reactor costs that fall after the period counted.",
+      "why": "Used in the video to test Frontier's assumptions; read it knowing the author's interest.",
+      "nuclear": true,
+      "tags": [
+        "Australia",
+        "critique"
+      ],
+      "assumptions": [
+        "Measures Frontier's cases against the grid operator's own plan and central demand forecast."
+      ],
+      "url": "https://cleanenergycouncil.org.au/getmedia/0d4c1b8f-3974-4ee2-a6fd-d3b043d6f1dd/cec-briefing-note_analysis-of-frontier-s-second-report-on-costs-of-nuclear-power-for-aus_dec24.pdf",
+      "checked": "summary",
+      "group": "Peak body of Australia's clean energy industry, with an interest in renewables."
+    },
+    {
+      "id": "csiro-gencost-2026",
+      "category": "nuclear-debate",
+      "type": "Cost report",
+      "title": "GenCost 2025-26: final report",
+      "authors": "CSIRO",
+      "year": 2026,
+      "venue": "CSIRO, July 2026",
+      "stance": "No Nuclear",
+      "stance_note": "Finds a cheaper route to net zero without reactors.",
+      "finding": "The lowest-cost net zero grid in 2050 rests mainly on solar and onshore wind, with hydro, storage and new lines. Large reactors come out slightly dearer than gas with carbon capture, and small modular reactors dearer still.",
+      "why": "Australia's yearly cost benchmark and the usual counterpoint to Frontier.",
+      "nuclear": true,
+      "tags": [
+        "Australia",
+        "costs",
+        "LCOE"
+      ],
+      "assumptions": [
+        "First-of-a-kind premium of 120% on the first reactor project and 60% on the second, as Australia has never built a power reactor.",
+        "Construction takes nearly six years.",
+        "Reactors run about as much as Australia's coal plants have, not flat out.",
+        "3 to 7% of generation stays on gas, or hydrogen takes its place.",
+        "Prices each MWh in 2050 instead of adding up a total bill."
+      ],
+      "url": "https://www.csiro.au/-/media/Energy/GenCost-2025-26-Final/GenCost_2025-26_Final_Report_20260715.pdf",
+      "checked": "summary",
+      "group": "CSIRO is Australia's national science agency."
+    },
+    {
+      "id": "csiro-nuclear-2024",
+      "category": "nuclear-debate",
+      "type": "Explainer",
+      "title": "The question of nuclear in Australia's electricity sector",
+      "authors": "CSIRO",
+      "year": 2024,
+      "venue": "CSIRO news, 9 December 2024",
+      "stance": "No Nuclear",
+      "stance_note": "Says reactors are neither the cheapest nor a quick option for Australia.",
+      "finding": "Nuclear is not the lowest-cost way to decarbonise Australia's electricity, and first generation would take at least 15 years even if the legal ban were lifted.",
+      "why": "A plain-language statement of CSIRO's case, including the lead time.",
+      "nuclear": true,
+      "tags": [
+        "Australia",
+        "lead time"
+      ],
+      "assumptions": [
+        "Australia has no nuclear development pipeline today.",
+        "First-of-a-kind premium of up to 120%, followed by a continuous building programme.",
+        "30-year economic life; a 60-year test did not change the conclusion."
+      ],
+      "url": "https://www.csiro.au/en/news/All/Articles/2024/December/Nuclear-explainer",
+      "checked": "summary",
+      "group": "CSIRO is Australia's national science agency."
+    },
+    {
+      "id": "cis-hilton-2025",
+      "category": "nuclear-debate",
+      "type": "Think-tank critique",
+      "title": "The cost of nuclear: some clarifications",
+      "authors": "Hilton, Z.",
+      "year": 2025,
+      "venue": "Centre for Independent Studies (undated page, about early 2025)",
+      "stance": "Nuclear",
+      "stance_note": "Defends nuclear against CSIRO's assumptions.",
+      "finding": "Argues that GenCost undersells nuclear by assuming a 30-year life and running hours well below what modern reactors can achieve.",
+      "why": "Shows which CSIRO assumptions nuclear supporters dispute.",
+      "nuclear": true,
+      "tags": [
+        "Australia",
+        "critique"
+      ],
+      "assumptions": [
+        "Modern reactors can last 60 years or more.",
+        "Cheap fuel should let reactors run as hard as brown-coal plants, about 90% of the time."
+      ],
+      "url": "https://cis.org.au/?p=118745",
+      "checked": "summary",
+      "group": "Zoe Hilton, senior policy analyst at the Centre for Independent Studies, an Australian think tank."
+    },
+    {
+      "id": "goke-2025",
+      "category": "nuclear-debate",
+      "type": "Modelling study",
+      "title": "Flexible nuclear power and fluctuating renewables? An analysis for decarbonized multi-vector energy systems",
+      "authors": "Göke, L., Wimmers, A., von Hirschhausen, C.",
+      "year": 2025,
+      "venue": "Energy Strategy Reviews",
+      "stance": "No Nuclear",
+      "stance_note": "Builds little or no nuclear unless reactors become much cheaper.",
+      "finding": "In a fossil-free European system for 2040, no nuclear is built at a middle reactor cost of about $5,430 per kW; it supplies about 10% at $4,100 to 4,500, and up to 52% only at $1,914.",
+      "why": "Shows how sharply the nuclear share depends on reactor cost when many other kinds of flexibility exist.",
+      "nuclear": true,
+      "tags": [
+        "Europe",
+        "flexibility"
+      ],
+      "assumptions": [
+        "Europe in 2040, hour by hour, with no fossil fuel and no carbon capture.",
+        "Reactors may ramp freely.",
+        "Hydrogen, heating, electric cars and new power lines also provide flexibility.",
+        "5% interest (0% and 10% also tested).",
+        "A single weather year, 2008."
+      ],
+      "doi": "10.1016/j.esr.2025.101782",
+      "open": "https://arxiv.org/abs/2302.14515",
+      "checked": "summary",
+      "group": "Energy-system researchers in Berlin."
+    },
+    {
+      "id": "jacobson-2022",
+      "category": "nuclear-debate",
+      "type": "Modelling study",
+      "title": "Low-cost solutions to global warming, air pollution, and energy insecurity for 145 countries",
+      "authors": "Jacobson, M.Z., von Krauland, A.-K., Coughlin, S.J., Dukas, E., Nelson, A.J.H., Palmer, F.C., Rasmussen, K.R.",
+      "year": 2022,
+      "venue": "Energy & Environmental Science 15",
+      "stance": "No Nuclear",
+      "stance_note": "Excludes nuclear by design.",
+      "finding": "Roadmaps to run all energy in 145 countries on wind, water and sunlight, ideally by 2035, with storage keeping the grid stable at low cost.",
+      "why": "The best-known 100% renewables study. It cannot say whether adding reactors would be cheaper, because they are left out.",
+      "nuclear": true,
+      "tags": [
+        "100% renewables",
+        "global"
+      ],
+      "assumptions": [
+        "Nuclear, carbon capture and bioenergy are excluded.",
+        "Storage includes batteries, hydrogen and hydro.",
+        "Countries are grouped into 24 regions for the grid tests."
+      ],
+      "doi": "10.1039/D2EE00722C",
+      "open": "https://web.stanford.edu/group/efmh/jacobson/Articles/I/WWS-145-Countries.html",
+      "checked": "outline",
+      "group": "Mark Z. Jacobson and co-authors, Stanford University."
+    },
+    {
+      "id": "goudriaan-2023",
+      "category": "nuclear-debate",
+      "type": "Published comment",
+      "title": "Comment on 'Low-cost solutions to global warming, air pollution, and energy insecurity for 145 countries'",
+      "authors": "Goudriaan, J.",
+      "year": 2023,
+      "venue": "Energy & Environmental Science 16",
+      "stance": "Nuclear",
+      "stance_note": "Says nuclear should not have been excluded.",
+      "finding": "Argues that Jacobson et al. rest on unrealistic assumptions and were wrong to leave out nuclear energy as an option.",
+      "why": "The formal challenge to the 145-country study; its authors published a reply (doi 10.1039/D2EE03964H).",
+      "nuclear": true,
+      "tags": [
+        "critique",
+        "100% renewables"
+      ],
+      "assumptions": [
+        "Only the abstract was read for this entry."
+      ],
+      "doi": "10.1039/D2EE03680K",
+      "checked": "summary"
+    },
+    {
+      "id": "princeton-nza-2021",
+      "category": "nuclear-debate",
+      "type": "National scenarios",
+      "title": "Net-Zero America: potential pathways, infrastructure, and impacts (final report summary)",
+      "authors": "Larson, E., Greig, C., Jenkins, J., et al.",
+      "year": 2021,
+      "venue": "Princeton University, 29 October 2021",
+      "stance": "Nuclear Depends",
+      "stance_note": "Nuclear ranges from none to a lot, at similar total cost.",
+      "finding": "Five routes to net zero by 2050 for the whole US economy, with nuclear running from nothing to about 250 GW of new reactors, and total energy-system costs close together ($26 to 28 trillion).",
+      "why": "Very different nuclear shares can come out at similar cost.",
+      "nuclear": true,
+      "tags": [
+        "USA",
+        "scenarios"
+      ],
+      "assumptions": [
+        "Five pathways, from all-renewables with nuclear phased out to large reactor building.",
+        "The most reactors, and new gas plants (some with carbon capture), appear when wind and solar building is capped.",
+        "2% social discount rate.",
+        "In the all-renewables path, wind and solar reach nearly 6 TW and no carbon is stored underground."
+      ],
+      "url": "https://netzeroamerica.princeton.edu/img/Princeton%20NZA%20FINAL%20REPORT%20SUMMARY%20%2829Oct2021%29.pdf",
+      "checked": "summary",
+      "group": "Research team at Princeton University."
+    },
+    {
+      "id": "eth-psi-2026",
+      "category": "nuclear-debate",
+      "type": "White paper",
+      "title": "Nuclear Power and the Future Swiss Energy System: A Techno-Economic Modelling Analysis",
+      "authors": "Bardow, A., Burgherr, P., Darudi, A., et al.",
+      "year": 2026,
+      "venue": "ETH Zurich and PSI, June 2026 (read through the PSI press release)",
+      "stance": "Nuclear Depends",
+      "stance_note": "Turns on reactor price, cost of money and state support.",
+      "finding": "At 8% financing, new reactors are too expensive in most of four models. At 5% and CHF 5,000 per kW the models build 2.6 to 4.9 GW; at CHF 12,000 per kW three of the four build none.",
+      "why": "The most direct recent evidence for Switzerland.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland",
+        "financing"
+      ],
+      "assumptions": [
+        "Four energy models, 2050, net-zero CO2.",
+        "Renewable generation target of 45 TWh.",
+        "Reactors at CHF 5,000 to 8,000 per kW, or 12,000 as in recent European and US projects.",
+        "Money at an 8% market rate, or 5% if the state takes on some of the risk.",
+        "Without new nuclear, net winter imports of 5.4 to 12.4 TWh."
+      ],
+      "url": "https://www.psi.ch/en/news/media-releases/when-new-nuclear-power-plants-are-worth-it-in-switzerland",
+      "open": "https://doi.org/10.3929/ethz-c-000801809",
+      "checked": "summary",
+      "group": "19 energy experts from ETH Zurich and the Paul Scherrer Institute."
+    },
+    {
+      "id": "genx-three-zones",
+      "category": "nuclear-debate",
+      "type": "Example dataset",
+      "title": "GenX example system, three zones (demand and weather data)",
+      "authors": "GenX Project",
+      "year": 2026,
+      "venue": "GenX.jl on GitHub (accessed December 2026)",
+      "stance": "Nuclear Depends",
+      "stance_note": "Data only; it takes no side.",
+      "finding": "Hourly demand, wind and solar profiles used for the video's own one-region test (117 TWh a year, 24 GW peak).",
+      "why": "Input to the toy model in the video. It supports no conclusion about nuclear by itself.",
+      "nuclear": true,
+      "tags": [
+        "data"
+      ],
+      "assumptions": [
+        "The three zones were merged into one isolated region, for one year of hours.",
+        "Wind was rescaled to a 35% capacity factor.",
+        "The test has no hydro, imports or flexible demand, which may be why reactors never fall to zero."
+      ],
+      "url": "https://github.com/GenXProject/GenX.jl/tree/main/example_systems/1_three_zones"
     }
   ]
 }
