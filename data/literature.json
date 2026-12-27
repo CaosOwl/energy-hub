@@ -1,8 +1,18 @@
 {
   "title": "Energy system modelling for the energy transition",
   "updated": "2026-12-27",
-  "about": "Curated high-quality literature: assessment reports, meta-studies, systematic reviews, model intercomparisons, methodological standards and landmark modelling studies. Key findings are short paraphrases; read the originals before citing. Each entry links to the original and lists its main assumptions and who wrote it. The 'Nuclear or not' group also holds advocacy and think-tank pieces, labelled as such.",
+  "about": "Curated high-quality literature: assessment reports, meta-studies, systematic reviews, model intercomparisons, methodological standards and landmark modelling studies. Key findings are short paraphrases; read the originals before citing. Each entry links to the original and lists its main assumptions and who wrote it. The 'nuclear or not' groups also hold advocacy, think-tank and news pieces, labelled as such.",
   "categories": [
+    {
+      "id": "italy-nuclear",
+      "label": "Italy: nuclear or not",
+      "blurb": "Studies and sources on Italy, mostly those behind the video. Each is tagged Nuclear, No Nuclear or Nuclear Depends, with the reason for the tag. Some were read only as excerpts or news coverage, and not every study is here."
+    },
+    {
+      "id": "swiss-nuclear",
+      "label": "Switzerland: nuclear or not",
+      "blurb": "Studies and sources on Switzerland, mostly those behind the video. Each is tagged Nuclear, No Nuclear or Nuclear Depends, with the reason for the tag. Some were read only as excerpts or news coverage, and not every study is here."
+    },
     {
       "id": "nuclear-debate",
       "label": "Nuclear or not",
@@ -209,7 +219,7 @@
     },
     {
       "id": "ch-ep2050",
-      "category": "assessments",
+      "category": "swiss-nuclear",
       "type": "National scenarios",
       "title": "Energieperspektiven 2050+ (Swiss Energy Perspectives 2050+)",
       "authors": "Prognos, TEP Energy, Infras, Ecoplan for the Swiss Federal Office of Energy (SFOE/BFE)",
@@ -231,7 +241,12 @@
         "Population, economic growth and energy prices are fixed inputs taken from federal framework data (documented in the report's 'Rahmendaten' annex).",
         "The overview page read here does not give the numeric inputs; see the short report and the technical report."
       ],
-      "group": "Commissioned by the Swiss Federal Office of Energy (BFE) and carried out by a consortium of four consultancies: Prognos (lead), TEP Energy, Infras and Ecoplan. These firms have produced the federal energy perspectives for many years, and the results are the official basis of Swiss energy and climate policy."
+      "group": "Commissioned by the Swiss Federal Office of Energy (BFE) and carried out by a consortium of four consultancies: Prognos (lead), TEP Energy, Infras and Ecoplan. These firms have produced the federal energy perspectives for many years, and the results are the official basis of Swiss energy and climate policy.",
+      "also": [
+        "assessments"
+      ],
+      "stance": "No Nuclear",
+      "stance_note": "Assumes no new plants, as the law then required, so it never tests them."
     },
     {
       "id": "jenkins-2018",
@@ -1631,15 +1646,15 @@
     },
     {
       "id": "eth-psi-2026",
-      "category": "nuclear-debate",
+      "category": "swiss-nuclear",
       "type": "White paper",
       "title": "Nuclear Power and the Future Swiss Energy System: A Techno-Economic Modelling Analysis",
       "authors": "Bardow, A., Burgherr, P., Darudi, A., et al.",
       "year": 2026,
-      "venue": "ETH Zurich and PSI, June 2026 (read through the PSI press release)",
+      "venue": "ETH Zurich and PSI white paper, June 2026",
       "stance": "Nuclear Depends",
       "stance_note": "Turns on reactor price, cost of money and state support.",
-      "finding": "At 8% financing, new reactors are too expensive in most of four models. At 5% and CHF 5,000 per kW the models build 2.6 to 4.9 GW; at CHF 12,000 per kW three of the four build none.",
+      "finding": "At 8% financing, new reactors are too expensive in most of four models. At 5% and CHF 5,000 per kW the models build 2.6 to 4.9 GW; at CHF 12,000 per kW three of the four build none. Average 2050 wholesale prices are about the same, €44 to 45 per MWh, with or without new reactors.",
       "why": "The most direct recent evidence for Switzerland.",
       "nuclear": true,
       "tags": [
@@ -1656,7 +1671,10 @@
       "url": "https://www.psi.ch/en/news/media-releases/when-new-nuclear-power-plants-are-worth-it-in-switzerland",
       "open": "https://doi.org/10.3929/ethz-c-000801809",
       "checked": "summary",
-      "group": "19 energy experts from ETH Zurich and the Paul Scherrer Institute."
+      "group": "19 energy experts from ETH Zurich and the Paul Scherrer Institute.",
+      "also": [
+        "nuclear-debate"
+      ]
     },
     {
       "id": "genx-three-zones",
@@ -1680,6 +1698,511 @@
         "The test has no hydro, imports or flexible demand, which may be why reactors never fall to zero."
       ],
       "url": "https://github.com/GenXProject/GenX.jl/tree/main/example_systems/1_three_zones"
+    },
+    {
+      "id": "it-pniec-2024",
+      "category": "italy-nuclear",
+      "type": "National plan",
+      "title": "Piano Nazionale Integrato per l'Energia e il Clima (PNIEC), June 2024",
+      "authors": "Italian Ministry of Environment and Energy Security",
+      "year": 2024,
+      "venue": "Italian government; figures read as quoted in the Confindustria–ENEA report",
+      "stance": "Nuclear",
+      "stance_note": "Includes a scenario with new reactors and reports a saving from it.",
+      "finding": "The nuclear scenario has 0.4 GW in 2035, 2 GW in 2040, 3.5 GW in 2045 and about 8 GW in 2050 (about 11% of electricity), with a saving of about €17 billion against reaching net zero without reactors. A higher case goes to 16 GW.",
+      "why": "The government's own planning basis for a return to nuclear.",
+      "nuclear": true,
+      "tags": [
+        "Italy",
+        "national"
+      ],
+      "assumptions": [
+        "A scenario with nuclear is set beside one without.",
+        "Nuclear capacity by year is a scenario hypothesis.",
+        "The figures come from a report that quotes the plan; the plan's cost inputs were not checked."
+      ],
+      "checked": "outline",
+      "group": "The Italian government."
+    },
+    {
+      "id": "it-confindustria-enea-2025",
+      "category": "italy-nuclear",
+      "type": "Industry report",
+      "title": "Lo sviluppo dell'energia nucleare nel mix energetico nazionale",
+      "authors": "Confindustria and ENEA",
+      "year": 2025,
+      "venue": "Confindustria, July 2025",
+      "stance": "Nuclear",
+      "stance_note": "Argues for bringing nuclear back.",
+      "finding": "Makes the case for new reactors from 2035 and estimates benefits of about 2.5% of GDP and 117,000 jobs.",
+      "why": "The main case made by Italian industry together with the public research agency.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "First plant running in 2035.",
+        "Reactors at $3,000 to 5,000 per kW by 2050 and power at $70 to 110 per MWh (as reported in press coverage).",
+        "Only the first third of the report was read."
+      ],
+      "checked": "summary",
+      "url": "https://public.confindustria.it/repository/2025/07/11114336/documenti-rapporto-nucleare-confindustri-Rapporto-Nucleare-Confindustria-ENEA-2025.pdf",
+      "group": "Confindustria is Italy's main industry federation; ENEA is the public agency for energy and new technologies."
+    },
+    {
+      "id": "it-teha-2024",
+      "category": "italy-nuclear",
+      "type": "Consultancy study",
+      "title": "The new nuclear in Italy for citizens and businesses (press release)",
+      "authors": "TEHA Group, Edison and Ansaldo Nucleare",
+      "year": 2024,
+      "venue": "Press release, September 2024",
+      "stance": "Nuclear",
+      "stance_note": "Argues for small and advanced reactors.",
+      "finding": "Up to 20 small and advanced reactors could cover about 10% of demand by 2050, with over €50 billion of economic value and up to 117,000 jobs.",
+      "why": "The best-known Italian case for small reactors.",
+      "nuclear": true,
+      "tags": [
+        "Italy",
+        "SMR"
+      ],
+      "assumptions": [
+        "Small and advanced reactors of 100 to 450 MW.",
+        "About 10% of electricity demand by 2050.",
+        "Only the press release was read."
+      ],
+      "checked": "summary",
+      "url": "https://edison.it/sites/default/files/documents/Comunicato%20Stampa_Studio%20TEHA%20Group%20Edison%20Ansaldo%20Nucleare.pdf",
+      "group": "A consultancy, a utility and a reactor maker. The last two have a commercial interest in new reactors."
+    },
+    {
+      "id": "it-polimi-jrp-2026",
+      "category": "italy-nuclear",
+      "type": "Research platform results",
+      "title": "Nucleare e rinnovabili: il mix per un'Italia più sicura al 2050",
+      "authors": "Colombo and Pellegrini, on the Politecnico di Milano joint research platform",
+      "year": 2026,
+      "venue": "Agenda Digitale, 31 July 2026",
+      "stance": "Nuclear",
+      "stance_note": "Finds the system with reactors costs about half as much.",
+      "finding": "First results: a discounted total system cost of €650 to 750 billion with nuclear, about half that of a 100% renewable scenario, which could face up to 18 days in a row of disrupted supply if storage falls short.",
+      "why": "The strongest recent Italian claim that reactors lower total cost. The full report was not seen.",
+      "nuclear": true,
+      "tags": [
+        "Italy",
+        "system costs"
+      ],
+      "assumptions": [
+        "Nuclear of at least 8 to 16 GW.",
+        "Total system cost to 2050, discounted.",
+        "Compared with a 100% renewable scenario.",
+        "Full report not seen: cost and storage inputs unknown."
+      ],
+      "checked": "summary",
+      "url": "https://www.agendadigitale.eu/smart-city/nucleare-e-rinnovabili-il-mix-per-unitalia-piu-sicura-al-2050/",
+      "group": "A research platform of Politecnico di Milano with Enel, Eni, Edison, Ansaldo Nucleare and the Italian Nuclear Association."
+    },
+    {
+      "id": "it-polimi-leap-2026",
+      "category": "italy-nuclear",
+      "type": "Scenario study",
+      "title": "Scenari energetici al 2050 (press release)",
+      "authors": "Politecnico di Milano and LEAP",
+      "year": 2026,
+      "venue": "Press release, 2 July 2026",
+      "stance": "No Nuclear",
+      "stance_note": "Finds a 100% renewable power system the cheapest of those it analysed.",
+      "finding": "A 100% renewable power system by 2050 is feasible and the cheapest among the scenarios analysed: demand above 600 TWh, at least 190 GW of solar, over 100 GW of wind, about 190 GWh of batteries and about 90% less gas.",
+      "why": "The main recent Italian case for doing without reactors. The release gives no cost totals and does not say whether reactors were among the options.",
+      "nuclear": true,
+      "tags": [
+        "Italy",
+        "100% renewables"
+      ],
+      "assumptions": [
+        "Two simulation models, for 2030 to 2050.",
+        "Demand rises from about 300 to over 600 TWh.",
+        "Under 35 TWh of biomethane and synthetic methane as backup.",
+        "Only the two-page press release was read."
+      ],
+      "checked": "summary",
+      "url": "https://www.italiasolare.eu/wp-content/uploads/2026/07/20260702_scenari-energetici-al-2050.pdf",
+      "group": "Backed by Coordinamento FREE, Italia Solare, CNA and ECCO: renewable energy associations, a small business confederation and a climate think tank."
+    },
+    {
+      "id": "it-rinnovabili-2025",
+      "category": "italy-nuclear",
+      "type": "Advocacy report",
+      "title": "I costi del nucleare",
+      "authors": "100% Rinnovabili Network",
+      "year": 2025,
+      "venue": "January 2025, hosted by WWF Italy",
+      "stance": "No Nuclear",
+      "stance_note": "Argues against a return to reactors on cost.",
+      "finding": "Argues that electricity from reactors costs far more than from renewables, and from small reactors more still.",
+      "why": "States the case of the renewables side. Advocacy, not an independent model.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "Only a search excerpt was read for this entry."
+      ],
+      "checked": "outline",
+      "url": "https://wwf.it/uploads/RAPPORTO-I-COSTI-DEL-NUCLEARE-1.pdf",
+      "group": "A network that advocates a fully renewable energy system."
+    },
+    {
+      "id": "it-legambiente-2025",
+      "category": "italy-nuclear",
+      "type": "Advocacy report",
+      "title": "La chimera del nucleare",
+      "authors": "Legambiente",
+      "year": 2025,
+      "venue": "11 March 2025",
+      "stance": "No Nuclear",
+      "stance_note": "An environmental group arguing against the return.",
+      "finding": "Argues against bringing nuclear power back to Italy.",
+      "why": "States the environmental movement's case. Advocacy, not an independent model.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "Only a search excerpt was read for this entry."
+      ],
+      "checked": "outline",
+      "url": "https://greenreport.it/images/news/pdf/La%20chimera%20del%20nucleare.pdf",
+      "group": "Legambiente is a large Italian environmental association."
+    },
+    {
+      "id": "it-pastore-2025",
+      "category": "italy-nuclear",
+      "type": "Modelling study",
+      "title": "100% renewable energy Italy: A vision to achieve full energy system decarbonisation by 2050",
+      "authors": "Pastore, L.M., de Santoli, L.",
+      "year": 2025,
+      "venue": "Energy, vol. 317",
+      "stance": "No Nuclear",
+      "stance_note": "By its title it designs a fully renewable system, so without reactors.",
+      "finding": "A peer-reviewed vision of a fully renewable Italian energy system by 2050. Not read, and not used in the video.",
+      "why": "A further Italian academic study on the renewables-only side.",
+      "nuclear": true,
+      "tags": [
+        "Italy",
+        "100% renewables"
+      ],
+      "assumptions": [
+        "Not read: assumptions not checked."
+      ],
+      "checked": "outline",
+      "doi": "10.1016/j.energy.2025.134749"
+    },
+    {
+      "id": "it-bdi-2025",
+      "category": "italy-nuclear",
+      "type": "Central bank paper",
+      "title": "L'atomo fuggente (Questioni di Economia e Finanza 947)",
+      "authors": "Lavecchia, L., Pasquini, A.",
+      "year": 2025,
+      "venue": "Bank of Italy, June 2025, and memo to the Chamber of Deputies, February 2026",
+      "stance": "Nuclear Depends",
+      "stance_note": "Takes no side: the effect on prices is hard to assess.",
+      "finding": "The effect on electricity prices is hard to assess and only part of any saving would reach bills. Recent European reactors ran far over budget: Flamanville 3 over three times, Olkiluoto about twice, Hinkley Point C about three times. It also notes that the assumptions behind a saving of about €16 billion, estimated by the national nuclear platform, were not available.",
+      "why": "A neutral institution's look at what a return would and would not change.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "Any cost saving would pass only partly into prices.",
+        "No uranium, enrichment or fuel fabrication in Italy today.",
+        "Overruns judged from recent European projects."
+      ],
+      "checked": "summary",
+      "url": "https://www.bancaditalia.it/pubblicazioni/qef/2025-0947/index.html",
+      "group": "The Italian central bank."
+    },
+    {
+      "id": "it-polito-2026",
+      "category": "italy-nuclear",
+      "type": "Modelling study",
+      "title": "Key determinants of nuclear fission competitiveness and implications of its potential restart for the Italian power system",
+      "authors": "Mastrantuono, A., Nicoli, M., Di Cosmo, V., Mosso, D., de Queiroz, A.R., Savoldi, L.",
+      "year": 2026,
+      "venue": "Energy, vol. 360",
+      "stance": "Nuclear Depends",
+      "stance_note": "Nuclear competes if capital costs stay moderate and financing is good.",
+      "finding": "Nuclear is viable in most scenarios with stable or moderately rising capital costs, and financing is decisive. With up to 8 GW by 2050, imports nearly halve, system cost is up to €8 billion lower, storage needs fall 42%, curtailment 35% and land use 25%.",
+      "why": "Peer-reviewed Italian modelling that says what its result depends on.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "Nuclear limited to 8 GW by 2050.",
+        "An open-source energy model of Italy with several regions, including the reactor fuel cycle.",
+        "Only the abstract and repository record were read."
+      ],
+      "checked": "summary",
+      "doi": "10.1016/j.energy.2026.141475",
+      "group": "Researchers at Politecnico di Torino and partners."
+    },
+    {
+      "id": "it-oecd-2026",
+      "category": "italy-nuclear",
+      "type": "Background",
+      "title": "OECD Economic Surveys: Italy 2026, chapter on sustainable energy and electricity supply",
+      "authors": "OECD",
+      "year": 2026,
+      "venue": "OECD",
+      "stance": "Nuclear Depends",
+      "stance_note": "Background only; its view on reactors was not assessed.",
+      "finding": "Used for background on Italy's referendums of 1987 and 2011 against nuclear power.",
+      "why": "Context for the video, not a scenario study.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "Background source, not a scenario study."
+      ],
+      "checked": "summary",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-surveys-italy-2026_539538b2-en/full-report/securing-sustainable-energy-and-competitive-electricity-supplies_ab2f8a62.html"
+    },
+    {
+      "id": "it-agi-law-2026",
+      "category": "italy-nuclear",
+      "type": "News",
+      "title": "AGI report on what Italy's enabling law for nuclear power changes",
+      "authors": "AGI",
+      "year": 2026,
+      "venue": "AGI, 24 September 2026",
+      "stance": "Nuclear Depends",
+      "stance_note": "News report; takes no side.",
+      "finding": "The Senate approved the enabling law on 23 September 2026 (81 to 51, with 7 abstentions), giving the government 12 months to write the detailed rules.",
+      "why": "Context: where the law stands.",
+      "nuclear": true,
+      "tags": [
+        "Italy"
+      ],
+      "assumptions": [
+        "News report, not a study."
+      ],
+      "checked": "summary",
+      "url": "https://www.agi.it/economia/news/2026-09-24/nucleare-cosa-cambia-italia-39215868/"
+    },
+    {
+      "id": "ch-axpo-2026",
+      "category": "swiss-nuclear",
+      "type": "Utility study",
+      "title": "Axpo Energy Reports: synthesis",
+      "authors": "Axpo",
+      "year": 2026,
+      "venue": "Axpo, 24 March 2026",
+      "stance": "Nuclear Depends",
+      "stance_note": "A judgment call: keeps both routes open. Reactors come out cheaper to build, but only from 2045.",
+      "finding": "Building out to 2050 costs about CHF 53 billion with two new reactors against CHF 68 billion with renewables and gas, import costs excluded. With reactors, new solar is 16.8 GW instead of 25.8 and new wind 2.5 GW instead of 5.8.",
+      "why": "A detailed winter analysis by a company that runs Swiss reactors.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "Two new reactors (2.2 GW, AP1000 type), 2045 at the earliest.",
+        "Real cost of capital 5%.",
+        "A six-year delay adds about CHF 18 per MWh.",
+        "Import costs are not in the build-out totals."
+      ],
+      "checked": "summary",
+      "url": "https://www.axpo.com/content/dam/axpo19/ch/energy-reports/reports/en/Axpo_Energy_Reports_Synthese_EN.pdf",
+      "group": "A Swiss utility that operates nuclear plants."
+    },
+    {
+      "id": "ch-srf-axpo-2026",
+      "category": "swiss-nuclear",
+      "type": "News",
+      "title": "Stromversorgung der Schweiz: viele Unsicherheiten rund um neue Kernkraftwerke",
+      "authors": "SRF",
+      "year": 2026,
+      "venue": "SRF News",
+      "stance": "Nuclear Depends",
+      "stance_note": "News report; takes no side.",
+      "finding": "Reporting on Axpo's study, gives a construction cost of at least CHF 7 to 10 billion per plant.",
+      "why": "Source of the plant cost shown for Axpo in the video.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "News report, not a study."
+      ],
+      "checked": "summary",
+      "url": "https://www.srf.ch/news/schweiz/stromversorgung-der-schweiz-viele-unsicherheiten-rund-um-neue-kernkraftwerke"
+    },
+    {
+      "id": "ch-bak-2026",
+      "category": "swiss-nuclear",
+      "type": "Consultancy study",
+      "title": "Impact-Analyse KKW-Ersatzneubau (impact analysis of a replacement nuclear plant)",
+      "authors": "BAK Economics",
+      "year": 2026,
+      "venue": "For economiesuisse, July 2026",
+      "stance": "Nuclear",
+      "stance_note": "Finds a new plant economically viable.",
+      "finding": "One large EPR-type reactor (1.63 GW) running from 2050, at about CHF 17 billion, is economically viable and would need public support of the same order as hydro, solar or wind.",
+      "why": "The main recent Swiss case in favour.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "One EPR-type reactor of 1.63 GW from 2050, about CHF 17.25 billion.",
+        "Takes inputs from other work, including the Nexus-e model and Axpo.",
+        "The grid is not modelled."
+      ],
+      "checked": "summary",
+      "url": "https://backend.economiesuisse.ch/sites/default/files/2026-07/BAK_Economics_ecnoomiesuisse_Impact-Analyse_KKW-Ersatzneubau.pdf",
+      "group": "Commissioned by economiesuisse, the Swiss business federation."
+    },
+    {
+      "id": "ch-ses-2026",
+      "category": "swiss-nuclear",
+      "type": "Advocacy study",
+      "title": "Studie: Optimierung der Energiestrategie",
+      "authors": "Schweizerische Energie-Stiftung (SES)",
+      "year": 2026,
+      "venue": "SES, May 2026",
+      "stance": "No Nuclear",
+      "stance_note": "Argues a new reactor would lose money and proposes a route without one.",
+      "finding": "A 1.6 GW Flamanville-type reactor would cost about CHF 30 billion and lose CHF 500 to 900 million a year. It proposes wind, winter solar and better use of storage lakes instead.",
+      "why": "The main Swiss case against new reactors found for the video.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "Cost based on a Flamanville-type reactor of 1.6 GW.",
+        "Only excerpts were read for this entry."
+      ],
+      "checked": "outline",
+      "url": "https://energiestiftung.ch/files/energiestiftung/Studien/2026_Studie_Optimierung_Energiestrategie/2026_Studie_Optimierung_Energiestrategie.pdf",
+      "group": "A foundation that opposes nuclear power."
+    },
+    {
+      "id": "ch-avenir-2026",
+      "category": "swiss-nuclear",
+      "type": "Think-tank analysis",
+      "title": "Was Strom aus Kernkraft kostet",
+      "authors": "Eisenring, C.",
+      "year": 2026,
+      "venue": "Avenir Suisse, autumn 2026",
+      "stance": "Nuclear Depends",
+      "stance_note": "Nuclear looks feasible but dear at market returns; rejects new subsidies.",
+      "finding": "A new plant at CHF 10 to 15 billion would produce at about CHF 172 per MWh at an 8% return and CHF 114 at 5% (range 89 to 272), near large solar at about 160 and well above the 2025 market price of 97.",
+      "why": "Sets the reactor's power cost beside solar and the market price.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "Plant cost CHF 10 to 15 billion.",
+        "Investors' return 8%, with 5% as a second case.",
+        "Large solar at about CHF 160 per MWh once the timing of output counts.",
+        "No new subsidies."
+      ],
+      "checked": "summary",
+      "url": "https://www.avenir-suisse.ch/de/essential/was-strom-aus-kernkraft-kostet",
+      "group": "A market-oriented Swiss think tank."
+    },
+    {
+      "id": "ch-academies-2026",
+      "category": "swiss-nuclear",
+      "type": "Fact base",
+      "title": "Swiss Academies on the cost of a new nuclear plant (as reported by Moneycab)",
+      "authors": "Swiss Academies of Arts and Sciences",
+      "year": 2026,
+      "venue": "August 2026, read through news coverage",
+      "stance": "Nuclear Depends",
+      "stance_note": "Gives a wide cost range and takes no side.",
+      "finding": "Building a new plant would cost CHF 14 to 43 billion.",
+      "why": "An academic range for construction cost. The original was not read.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "Only news coverage was read; what lies behind the range was not checked."
+      ],
+      "checked": "outline",
+      "url": "https://www.moneycab.com/energie/avenir-suisse-haelt-neues-akw-fuer-10-bis-15-milliarden-fuer-machbar/",
+      "group": "The association of the Swiss scientific academies."
+    },
+    {
+      "id": "ch-vote-2027",
+      "category": "swiss-nuclear",
+      "type": "News",
+      "title": "Switzerland to vote on nuclear power, foie gras and naturalisation in February 2027",
+      "authors": "swissinfo.ch",
+      "year": 2026,
+      "venue": "swissinfo.ch",
+      "stance": "Nuclear Depends",
+      "stance_note": "News report; takes no side.",
+      "finding": "The popular vote on allowing new reactors again is set for 28 February 2027.",
+      "why": "Context: the date of the vote.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "News report, not a study."
+      ],
+      "checked": "summary",
+      "url": "https://swissinfo.ch/eng/swiss-politics/switzerland-to-vote-on-nuclear-power-foie-gras-and-naturalisation-in-february-2027/92289088"
+    },
+    {
+      "id": "ch-parliament-2026",
+      "category": "swiss-nuclear",
+      "type": "News",
+      "title": "Swiss parliament backs lifting ban on new nuclear power plants",
+      "authors": "Anadolu Agency",
+      "year": 2026,
+      "venue": "Anadolu Agency, June 2026",
+      "stance": "Nuclear Depends",
+      "stance_note": "News report; takes no side.",
+      "finding": "Parliament approved the counter-proposal to the 'Stop Blackouts' initiative in June 2026, lifting the ban on new reactors subject to the popular vote.",
+      "why": "Context: what parliament decided.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "News report, not a study."
+      ],
+      "checked": "summary",
+      "url": "https://aa.com.tr/en/europe/swiss-parliament-backs-lifting-ban-on-new-nuclear-power-plants/3971896"
+    },
+    {
+      "id": "ch-nei-background",
+      "category": "swiss-nuclear",
+      "type": "News",
+      "title": "Switzerland reconsiders nuclear exit",
+      "authors": "Nuclear Engineering International",
+      "year": "n.d.",
+      "venue": "NEI Magazine (date not recorded)",
+      "stance": "Nuclear Depends",
+      "stance_note": "News report; used only for background.",
+      "finding": "Four reactors supply about 30% of Swiss electricity.",
+      "why": "Context: today's nuclear share.",
+      "nuclear": true,
+      "tags": [
+        "Switzerland"
+      ],
+      "assumptions": [
+        "News report, not a study."
+      ],
+      "checked": "summary",
+      "url": "https://www.neimagazine.com/news/switzerland-reconsiders-nuclear-exit/"
     }
   ]
 }

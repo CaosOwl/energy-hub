@@ -566,16 +566,17 @@
       <div class="card-actions"><a href="${esc(paperLink(p))}" target="_blank" rel="noopener">Read the original</a><button class="link" data-paper="${esc(p.id)}" data-tab="assumptions">Assumptions</button><button class="link" data-paper="${esc(p.id)}" data-tab="authors">Authors</button></div>
     </article>`;
   }
+  const inGroup = (p, id) => p.category === id || (p.also || []).includes(id);
   function renderLiterature() {
     const L = state.literature, { q, cat, stance, sort, nuclear } = state.lit;
     $("#lit-about").textContent = L.items.length ? `${L.about} Last updated ${L.updated}.` : "";
     $("#lit-cat").innerHTML = chip("data-cat", "all", "All", cat === "all", L.items.length) +
-      L.categories.map((c) => chip("data-cat", c.id, c.label, cat === c.id, L.items.filter((i) => i.category === c.id).length)).join("");
+      L.categories.map((c) => chip("data-cat", c.id, c.label, cat === c.id, L.items.filter((i) => inGroup(i, c.id)).length)).join("");
     $("#lit-stance").innerHTML = chip("data-stance", "all", "Any stance", stance === "all") +
       Object.entries(STANCES).map(([s, c]) => chip("data-stance", s, s, stance === s, L.items.filter((i) => i.stance === s).length, c)).join("");
     const ql = q.toLowerCase();
     const items = L.items.filter((p) =>
-      (cat === "all" || p.category === cat) && (stance === "all" || p.stance === stance) && (!nuclear || p.nuclear) &&
+      (cat === "all" || inGroup(p, cat)) && (stance === "all" || p.stance === stance) && (!nuclear || p.nuclear) &&
       (!ql || [p.title, p.authors, p.venue, p.finding, p.why, p.type, p.stance, p.stance_note, (p.tags || []).join(" ")].join(" ").toLowerCase().includes(ql)));
     const box = $("#lit-list");
     if (!items.length) {
@@ -583,13 +584,13 @@
       return;
     }
     if (sort === "category") {
-      box.innerHTML = L.categories.map((c) => {
-        const group = items.filter((p) => p.category === c.id);
+      box.innerHTML = L.categories.filter((c) => cat === "all" || c.id === cat).map((c) => {
+        const group = items.filter((p) => cat === "all" ? p.category === c.id : true);
         return group.length ? `<section class="lit-group"><h2>${esc(c.label)}</h2><p class="note">${esc(c.blurb)}</p><div class="rows">${group.map(paperHTML).join("")}</div></section>` : "";
       }).join("");
     } else {
       const dir = sort === "newest" ? -1 : 1;
-      box.innerHTML = `<div class="rows">${items.slice().sort((a, b) => dir * (a.year - b.year) || a.title.localeCompare(b.title)).map(paperHTML).join("")}</div>`;
+      box.innerHTML = `<div class="rows">${items.slice().sort((a, b) => dir * ((+a.year || 0) - (+b.year || 0)) || a.title.localeCompare(b.title)).map(paperHTML).join("")}</div>`;
     }
   }
   $("#lit-search").addEventListener("input", (e) => { state.lit.q = e.target.value.trim(); renderLiterature(); });

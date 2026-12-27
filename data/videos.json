@@ -3,6 +3,96 @@
   "about": "Animated explainers on energy topics, collected in one place. Tap a chapter to jump straight to it; the app remembers where you stopped.",
   "videos": [
     {
+      "id": "switzerland-nuclear",
+      "title": "Switzerland and nuclear: what the studies assume",
+      "topic": "nuclear",
+      "date": "2026-12-27",
+      "duration": 293,
+      "file": "videos/switzerland-nuclear.mp4",
+      "poster": "videos/switzerland-nuclear.jpg",
+      "summary": "The Swiss studies for, against and in between, ahead of the vote of 28 February 2027: what each assumes and why they differ. Sources are in the Studies tab under 'Switzerland: nuclear or not'.",
+      "made": "Animated with Manim · narrated with ElevenLabs (Philip)",
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Introduction"
+        },
+        {
+          "t": 16,
+          "title": "The starting point"
+        },
+        {
+          "t": 42,
+          "title": "ETH and PSI"
+        },
+        {
+          "t": 95,
+          "title": "Axpo"
+        },
+        {
+          "t": 138,
+          "title": "In favour"
+        },
+        {
+          "t": 161,
+          "title": "Without new reactors"
+        },
+        {
+          "t": 189,
+          "title": "In between"
+        },
+        {
+          "t": 231,
+          "title": "Why they differ"
+        },
+        {
+          "t": 276,
+          "title": "Before you vote"
+        }
+      ]
+    },
+    {
+      "id": "italy-nuclear",
+      "title": "Italy and nuclear: what the studies assume",
+      "topic": "nuclear",
+      "date": "2026-12-27",
+      "duration": 327,
+      "file": "videos/italy-nuclear.mp4",
+      "poster": "videos/italy-nuclear.jpg",
+      "summary": "The Italian plan and the studies for, against and in between: what each assumes, who is behind it, and why they differ. Sources are in the Studies tab under 'Italy: nuclear or not'.",
+      "made": "Animated with Manim · narrated with ElevenLabs (Philip)",
+      "chapters": [
+        {
+          "t": 0,
+          "title": "Introduction"
+        },
+        {
+          "t": 24,
+          "title": "The starting point"
+        },
+        {
+          "t": 48,
+          "title": "The official plan"
+        },
+        {
+          "t": 81,
+          "title": "Studies in favour"
+        },
+        {
+          "t": 152,
+          "title": "Without reactors"
+        },
+        {
+          "t": 214,
+          "title": "In between"
+        },
+        {
+          "t": 264,
+          "title": "Why they differ"
+        }
+      ]
+    },
+    {
       "id": "nuclear-or-not-studies",
       "title": "Nuclear or not: what the studies assume",
       "topic": "nuclear",
@@ -10,7 +100,7 @@
       "duration": 854,
       "file": "videos/nuclear-studies.mp4",
       "poster": "videos/nuclear-studies.jpg",
-      "summary": "Nine widely discussed studies for and against new reactors, the assumptions that split them, and a small model testing which ones flip the answer. Its sources are in Literature under 'Nuclear or not'.",
+      "summary": "Nine widely discussed studies for and against new reactors, the assumptions that split them, and a small model testing which ones flip the answer. Its sources are in the Studies tab under 'Nuclear or not'.",
       "made": "Animated with Manim · narrated with ElevenLabs (Philip)",
       "chapters": [
         {
