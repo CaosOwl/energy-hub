@@ -4903,5 +4903,19 @@
    "tech"
   ],
   "score": 2.56
+ },
+ {
+  "title": "When trackers don’t talk",
+  "link": "https://www.pv-magazine.com/2026/11/14/when-trackers-dont-talk/",
+  "summary": "Single-axis trackers rotate throughout the day, continuously reshaping the radio environment that keeps each row of modules communicating with the plant controller. Poor design of these wireless networks leaves…",
+  "date": "2026-11-14T05:00+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "tech"
+  ],
+  "score": 2.58
  }
 ]
