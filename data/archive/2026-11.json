@@ -5797,5 +5797,436 @@
    "tech"
   ],
   "score": 3.22
+ },
+ {
+  "title": "Urenco, Blykalla sign HALEU deal",
+  "link": "https://www.world-nuclear-news.org/articles/urenco-blykalla-sign-haleu-deal",
+  "summary": "An agreement between Swedish advanced reactor developer Blykalla and uranium enrichment company Urenco to provide enrichment for the fuel for Blykalla's first US unit is the world's first HALEU enrichment contract for a…",
+  "date": "2026-11-17T12:28+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 9.63
+ },
+ {
+  "title": "NRC issues final rule on ACRS reform",
+  "link": "https://www.ans.org/news/2026-11-17/article-8585/nrc-issues-final-rule-on-acrs-reform/",
+  "summary": "The Nuclear Regulatory Commission has finalized a rule impacting the role of the agency’s independent Advisory Committee on Reactor Safeguards. The direct final rule streamlines the ACRS’s role in reviews, focusing its…",
+  "date": "2026-11-17T13:18+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear",
+   "markets"
+  ],
+  "score": 7.31
+ },
+ {
+  "title": "IAEA sees commitment to safety at Kansai's Mihama unit 3",
+  "link": "https://www.world-nuclear-news.org/articles/iaea-sees-commitment-to-safety-at-kansais-mihama-unit-3",
+  "summary": "An International Atomic Energy Agency team of experts has completed a review of long-term operational safety of unit 3 of Kansai Electric Power Company's Mihama nuclear power plant in Japan, which reviewed the plant's…",
+  "date": "2026-11-17T11:59+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.22
+ },
+ {
+  "title": "Chernobyl and Fukushima sharing decommissioning experience",
+  "link": "https://www.world-nuclear-news.org/articles/chernobyl-and-fukushima-sharing-decommissioning-experience",
+  "summary": "Experts from the Chernobyl and Fukushima Daiichi nuclear power plants are sharing experience on how to safely decommission the units destroyed in their respective accidents.",
+  "date": "2026-11-17T10:21+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 7.21
+ },
+ {
+  "title": "Bangladesh's Rooppur 1 supplies country's first nuclear energy",
+  "link": "https://www.world-nuclear-news.org/articles/bangladeshs-rooppur-1-nuclear-supplies-countrys-first-nuclear-energy",
+  "summary": "Rooppur 1, Bangladesh's first nuclear power plant unit, has been connected to the country's grid and supplied its first electricity.",
+  "date": "2026-11-17T12:38+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "tech"
+  ],
+  "score": 6.02
+ },
+ {
+  "title": "France launches roadmap for fusion energy development",
+  "link": "https://www.world-nuclear-news.org/articles/france-launches-roadmap-for-fusion-energy-development",
+  "summary": "Philippe Baptiste, France's Minister for Higher Education, Research and Space, has announced the country’s new ten-year strategy for fusion energy development.",
+  "date": "2026-11-17T11:57+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.02
+ },
+ {
+  "title": "New York names contenders for next step of nuclear programme",
+  "link": "https://www.world-nuclear-news.org/articles/new-york-names-contenders-for-next-step-of-nuclear-programme",
+  "summary": "The New York Power Authority announced the names of the ten nuclear energy developers it has qualified to go forward in its process to select potential partners for its effort to develop at least 1 GWe of advanced…",
+  "date": "2026-11-17T10:59+00:00",
+  "source": "wnn",
+  "sourceName": "World Nuclear News",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 6.01
+ },
+ {
+  "title": "Monument Valley and Rifle: Monitoring Plant-Based Approaches to Milling Site Remediation",
+  "link": "https://www.ans.org/news/2026-11-17/article-8429/monument-valley-and-rifle-monitoring-plantbased-approaches-to-milling-site-remediation/",
+  "summary": "The U.S. Environmental Protection Agency estimates there are as many as 15,000 sites associated with abandoned uranium mine (AUM) waste across the American West. The Navajo Nation alone is affected by more than 500 of…",
+  "date": "2026-11-17T15:28+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.23
+ },
+ {
+  "title": "Remediation without a category",
+  "link": "https://www.ans.org/news/2026-11-17/article-8429/remediation-without-a-category/",
+  "summary": "The U.S. Environmental Protection Agency estimates there are as many as 15,000 sites associated with abandoned uranium mine (AUM) waste across the American West. The Navajo Nation alone is affected by more than 500 of…",
+  "date": "2026-11-17T15:28+00:00",
+  "source": "ans",
+  "sourceName": "ANS Nuclear Newswire",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "nuclear"
+  ],
+  "score": 5.23
+ },
+ {
+  "title": "How does EIA account for small differences between energy supply and demand data?",
+  "link": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
+  "summary": "EIA uses over 60 surveys to collect data on the U.S. energy sector's supply and demand. In theory, supply and demand should balance. In practice, we often have small differences between our total supply and total demand…",
+  "date": "2026-11-17T14:00+00:00",
+  "source": "eia",
+  "sourceName": "EIA – Today in Energy",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.54
+ },
+ {
+  "title": "Most states fail ‘community power’ test, advocacy group says",
+  "link": "https://www.utilitydive.com/news/most-states-fail-community-power-test-advocacy-group-says/874915/",
+  "summary": "The Institute for Local Self-Reliance issued letter grades based on the presence or absence of policies it sees as supportive of virtual power plants and local control over energy systems.",
+  "date": "2026-11-17T16:43+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Batteries included: A practical checklist for storage owners, operators to boost reliability",
+  "link": "https://www.utilitydive.com/news/battery-storage-markets-ercot-xpansiv/873451/",
+  "summary": "Sophisticated storage operators can utilize defined escalation pathways, telemetry monitoring and situational awareness tools to coordinate when grid conditions require support, writes Xpansiv’s Brian Fellon.",
+  "date": "2026-11-17T15:44+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "New York eyes 2030 storage goal with second bulk procurement",
+  "link": "https://www.utilitydive.com/news/nyserda-bulk-energy-storage-solicitation/874888/",
+  "summary": "The solicitation seeks up to 1 GW of energy storage, with a preference for longer-duration resources able to alleviate grid congestion and displace peaker-plant emissions in downstate New York.",
+  "date": "2026-11-17T15:32+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech",
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Grid operators file closely watched large load interconnection reforms at FERC",
+  "link": "https://www.utilitydive.com/news/pjm-rto-large-load-interconnection-ferc-show-cause/874872/",
+  "summary": "The PJM Interconnection proposed revamping its interconnection process by studying large load and generation interconnection requests in a single, one-year review. Others focused on load flexibility,…",
+  "date": "2026-11-17T14:28+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "markets"
+  ],
+  "score": 3.22
+ },
+ {
+  "title": "Elevated demand for gas turbines could persist through 2035: Siemens Energy",
+  "link": "https://www.utilitydive.com/news/elevated-demand-for-gas-turbines-could-persist-through-2035-siemens-energy/874839/",
+  "summary": "The U.S. midterms are not likely to slow turbine orders by data centers, company executives said, noting that turbine demand is also coming from diverse industries with long-term growth trajectories.",
+  "date": "2026-11-17T13:00+00:00",
+  "source": "utilitydive",
+  "sourceName": "Utility Dive",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "tech",
+   "markets"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "In the South, heat pumps are the secret to a more reliable grid",
+  "link": "https://www.canarymedia.com/articles/heat-pumps/south-heat-pumps-reliable-grid",
+  "summary": "For many in North Carolina and Tennessee, 2022’s Winter Storm Elliott lives in infamy. Temperatures plunged well below freezing for days at a time, just as families were gathered at home for the Christmas holiday. The…",
+  "date": "2026-11-17T11:00+00:00",
+  "source": "canary",
+  "sourceName": "Canary Media",
+  "access": "open",
+  "region": "us",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 3.21
+ },
+ {
+  "title": "New international energy storage alliance launched at COP31",
+  "link": "https://www.energymonitor.ai/news/new-energy-storage-alliance-launched-cop31/",
+  "summary": "A new international platform aimed at enhancing cooperation on energy storage was launched at the China Pavilion during COP31.",
+  "date": "2026-11-17T09:52+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "tech",
+   "transition"
+  ],
+  "score": 3.2
+ },
+ {
+  "title": "Satellite imagery reveals vegetation recovery at solar plant in semi-arid region of China",
+  "link": "https://www.pv-magazine.com/2026/11/17/satellite-imagery-reveals-vegetation-recovery-at-solar-plant-in-semi-arid-region-of-china/",
+  "summary": "Satellite imagery of a 21 GW solar power complex in China's Qinghai province shows that vegetation recovered within two years of PV installation. The researchers found that vegetation density increased by an average of…",
+  "date": "2026-11-17T08:57+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "nuclear",
+   "transition",
+   "tech"
+  ],
+  "score": 3.2
+ },
+ {
+  "title": "CIP awards offshore substation EPC contract for Fengmiao II in Taiwan",
+  "link": "https://www.energymonitor.ai/news/cip-offshore-substation-contract-fengmiao-ii/",
+  "summary": "CIP has signed an EPC contract for the offshore substation (OSS) of the 600MW Fengmiao II Offshore Wind Farm (OWF) in Taiwan.",
+  "date": "2026-11-17T07:45+00:00",
+  "source": "energymonitor",
+  "sourceName": "Energy Monitor",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition"
+  ],
+  "score": 3.2
+ },
+ {
+  "title": "The US solar manufacturing landscape in 2026",
+  "link": "https://www.pv-magazine.com/2026/11/17/the-us-solar-manufacturing-landscape-in-2026/",
+  "summary": "Having watched the global solar industry move from tens of megawatts annual demand to levels in excess of 500 GW by the early 2020s, the United States is finally making moves to create a silicon-based ecosystem to allow…",
+  "date": "2026-11-17T17:00+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.58
+ },
+ {
+  "title": "Poland awards 1.81 GW of solar in latest renewables auctions",
+  "link": "https://www.pv-magazine.com/2026/11/17/poland-awards-1-81-gw-of-solar-in-latest-renewables-auctions/",
+  "summary": "Winning solar bids ranged from PLN 180 ($49)/MWh to PLN 377.77/MWh, depending on project size. The post Poland awards 1.81 GW of solar in latest renewables auctions appeared first on pv magazine Global .",
+  "date": "2026-11-17T14:58+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Italy surpasses 1 million renewable-linked battery storage systems",
+  "link": "https://www.pv-magazine.com/2026/11/17/italy-surpasses-1-million-renewable-linked-battery-storage-systems/",
+  "summary": "Italy had more than 1 million electrochemical storage systems integrated with renewable energy installations at the end of October, with combined capacity of 12.84 GWh and power output of 6.5 GW, according to grid…",
+  "date": "2026-11-17T13:48+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Amazon to invest $7 billion in renewable energy in India by 2030",
+  "link": "https://www.pv-magazine.com/2026/11/17/amazon-to-invest-7-billion-in-renewable-energy-in-india-by-2030/",
+  "summary": "Amazon also announced four new utility-scale wind and solar projects with a combined total capacity of 934 MW in India. The projects have been secured through power purchase agreements (PPAs) and are part of Amazon’s…",
+  "date": "2026-11-17T12:37+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "transition",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "German companies develop safety concept for inverter-free plug-in battery storage",
+  "link": "https://www.pv-magazine.com/2026/11/17/german-companies-develop-safety-concept-for-inverter-free-plug-in-battery-storage/",
+  "summary": "The proposed system combines cell-level power electronics with real-time circuit monitoring to prevent household wiring from overheating. Each module will offer 2 kWh to 5 kWh of storage capacity, with integrated grid…",
+  "date": "2026-11-17T12:04+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "markets",
+   "tech"
+  ],
+  "score": 2.57
+ },
+ {
+  "title": "Sunkean unveils ETL-certified 2000 VDC TRUNK-T system at RE+",
+  "link": "https://www.pv-magazine.com/2026/11/17/sunkean-unveils-ul-certified-2000-vdc-trunk-ttm-system-at-re/",
+  "summary": "The manufacturer’s trunk system and factory-assembled PV wire harnesses are designed to simplify DC cable routing and reduce field wiring, offering configurable power collection options for different module arrangements…",
+  "date": "2026-11-17T10:00+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "tech"
+  ],
+  "score": 2.56
+ },
+ {
+  "title": "Chilean PV plant hit by cyberattack remains disconnected",
+  "link": "https://www.pv-magazine.com/2026/11/17/chilean-pv-plant-hit-by-cyberattack-remains-disconnected/",
+  "summary": "The 103 MW Huatacondo solar plant and its 98 MW/312 MWh battery storage system have been out of service for nearly three months. Chilean authorities are investigating the incident, while a lawmaker has requested details…",
+  "date": "2026-11-17T09:58+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.56
+ },
+ {
+  "title": "Dutch researchers develop LEGO-like solar blocks combining luminescent concentrators and perovskite PV cells",
+  "link": "https://www.pv-magazine.com/2026/11/17/dutch-researchers-develop-lego-like-solar-blocks-combining-luminescent-concentrators-and-perovskite-pv-cells/",
+  "summary": "The integration of perovskite PV cells will enable the colourful blocks to convert concentrated light into electricity, with expected efficiencies below 10%. Initial applications will target educational kits, with…",
+  "date": "2026-11-17T09:38+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.56
+ },
+ {
+  "title": "Vietnamese provinces back floating PV projects",
+  "link": "https://www.pv-magazine.com/2026/11/17/vietnamese-provinces-back-floating-pv-projects/",
+  "summary": "Vietnam’s uptake of floating solar projects continues with three provinces progressing utility-scale projects, including a groundbreaking ceremony for a 35 MW array. The post Vietnamese provinces back floating PV…",
+  "date": "2026-11-17T08:48+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.56
+ },
+ {
+  "title": "Fresnel-based agrivoltaic system redistributes sunlight beneath solar modules to boost crop yields",
+  "link": "https://www.pv-magazine.com/2026/11/17/fresnel-based-agrivoltaic-system-redistributes-sunlight-beneath-solar-modules-to-boost-crop-yields/",
+  "summary": "Indian researchers have developed a Fresnel-based agrivoltaic system that redistributes sunlight beneath solar modules, increasing spearmint biomass by 13% compared with a conventional configuration. The system improves…",
+  "date": "2026-11-17T07:23+00:00",
+  "source": "pvmag",
+  "sourceName": "pv magazine",
+  "access": "open",
+  "region": "global",
+  "tags": [
+   "transition",
+   "tech"
+  ],
+  "score": 2.56
  }
 ]
